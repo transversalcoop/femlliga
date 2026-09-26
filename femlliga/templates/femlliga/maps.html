@@ -58,6 +58,7 @@ for (let map of jsonData.maps) {
 
 var map = L.map("citymap").setView([39.46755210639808, -0.3794678565158268], 8);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    referrerPolicy: 'strict-origin-when-cross-origin',
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 
