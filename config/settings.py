@@ -17,6 +17,7 @@ import sys
 from datetime import timedelta
 from distutils.util import strtobool
 from pathlib import Path
+from urllib.parse import urlparse
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -287,6 +288,18 @@ SECURE_HSTS_PRELOAD = bool(strtobool(os.getenv("DJANGO_SECURE_HSTS_PRELOAD", "tr
 SECURE_SSL_REDIRECT = bool(strtobool(os.getenv("DJANGO_SECURE_SSL_REDIRECT", "true")))
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
+# OSM tile servers block requests that carry no Referer header, so Django's
+# default "same-origin" policy would break cross-origin map tiles
+SECURE_REFERRER_POLICY = os.getenv(
+    "DJANGO_SECURE_REFERRER_POLICY", "strict-origin-when-cross-origin"
+)
+
+MAP_TILE_URL = os.getenv(
+    "DJANGO_MAP_TILE_URL", "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+)
+# CSP img-src must list the tile host, otherwise switching providers fails silently
+MAP_TILE_HOST = urlparse(MAP_TILE_URL).netloc
+
 CSP_DEFAULT_SRC = ("'self'",)
 CSP_STYLE_SRC = (
     "'self'",
@@ -307,7 +320,7 @@ CSP_SCRIPT_SRC = (
 )
 CSP_IMG_SRC = (
     "'self'",
-    "tile.openstreetmap.org",
+    MAP_TILE_HOST,
     "unpkg.com",
     "data:",
 )

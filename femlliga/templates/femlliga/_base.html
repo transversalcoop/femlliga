@@ -67,9 +67,9 @@
         <footer class="bg-lightgrey">
           <div class="py-3 my-4 container">
             <div class="row">
-              <div class="col-12 col-md-6 col-lg-8">
+              <div class="col">
                 <div class="row">
-                  <div class="col-12 col-lg-6">
+                  <div class="col">
                     <p class="fw-bold">{{ _("INFORMACIÓ") }}</p>
                     <ul class="list-none">
                       <li class="mb-1"><a href="{{ url("page", args=["legal"]) }}">{{ _("Avís legal") }}</a></li>
@@ -78,32 +78,57 @@
                       <li class="mb-1"><a href="{{ url("page", args=["faq"]) }}">{{ _("Preguntes freqüents") }}</a></li>
                     </ul>
                   </div>
-                  <div class="col-12 col-lg-6 less-lg:mt-5">
+                  <div class="col">
                     <p class="fw-bold" id="contact">{{ _("CONTACTE") }}</p>
                     <p class="m-0">Tlf: {{ settings.CONTACT_PHONE }}</p>
                     <p class="m-0">{{ _("Correu electrònic:") }} {{ settings.CONTACT_EMAIL }}</p>
                     <p class="m-0"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/{{ settings.CONTACT_SOCIAL }}/">Instagram</a></p>
                     <p><a target="_blank" rel="noopener noreferrer" href="{{ settings.CONTACT_LINKS }}">{{ _("Enllaços") }}</a></p>
+                  </div>
+                  <div class="col">
                     <p>{{ _("Les imatges emprades pertanyen a") }} <a target="_blank" rel="noopener noreferrer" href="https://www.freepik.com">pikisuperstar - www.freepik.com</a></p>
                     <p>{{ _("Web creada amb <a target='_blank' rel='noopener noreferrer' href='https://github.com/transversalcoop/femlliga'>programari lliure</a>") }}</p>
                   </div>
                 </div>
               </div>
-              <div class="col-12 col-md-6 col-lg-4 less-md:mt-5">
-                <p class="m-0">{{ _("Un projecte desenvolupat per") }}</p>
-                <a target="_blank" rel="noopener noreferrer" href="https://transversalcoop.org">
-                  <img src="{{ static("transversal.png") }}" class="h-58px" alt="{{ _("Logo de la Cooperativa Transversal") }}" loading="lazy">
-                </a>
-
-                <p class="mt-3">{{ _("Amb el suport de") }}</p>
-                <a target="_blank" rel="noopener noreferrer" href="https://www.mdsocialesa2030.gob.es/">
-                  <img src="{{ static("mdsocialesa2030.png") }}" class="max-w-100" alt="{{ _("Logo del ministeri de drets socials, consum i agenda 2030") }}" loading="lazy">
-                </a>
-                <a target="_blank" rel="noopener noreferrer" href="https://castello.es/">
-                  <img src="{{ static("ajuntament_cs.png") }}" class="h-85px mt-4" alt="{{ _("Logo de l'Ajuntament de Castelló") }}" loading="lazy">
-                </a>
-              </div>
             </div>
+            <div class="row">
+              <div class="col col-md-4 col-lg-4">
+                <p class="fw-bold">{{ _("Un projecte desenvolupat per") }}</p>
+                <div class="row align-items-center">
+                  <div class="col">
+                  
+                  <a target="_blank" rel="noopener noreferrer" href="https://transversalcoop.org">
+                    <img src="{{ static("transversal.png") }}" class="img-fluid" alt="{{ _("Logo de la Cooperativa Transversal") }}" loading="lazy">
+                    
+                  </a>
+                  </div>
+                  <div class="col-3">
+
+                  <img src="{{ static("Logo-bolangera.png") }}" class="img-fluid w-100" alt="{{ _("Logo de Bolangera") }}" loading="lazy">
+                </div>
+                </div>
+              </div>
+              <div class="col">
+                <p class="fw-bold">{{ _("Amb el suport de") }}</p>
+                <div class="row align-items-center">
+                  <div class="col">
+                    <a href="https://www.mdsocialesa2030.gob.es/">
+                      <img src="{{ static("mdsocialesa2030.png") }}" class="img-fluid w-100" alt="..." loading="lazy">
+                    </a>
+                  </div>
+                  <div class="col-3">
+                    <a href="https://castello.es/">
+                      <img src="{{ static("ajuntament_cs.png") }}" class="img-fluid" alt="..." loading="lazy">
+                    </a>
+                  </div>
+                  <div class="col-3">
+                    <a href="https://www.dipcas.es/">
+                      <img src="{{ static("diputacion_castello.png") }}" class="img-fluid" alt="..." loading="lazy">
+                    </a>
+                  </div>
+                </div>
+              </div>
           </div>
         </footer>
       </wrapper>
@@ -117,7 +142,7 @@
       {% endif %}
 <script>
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("{{ static("sw.js") }}");
+  navigator.serviceWorker.register("{{ static('sw.js') }}");
 }
 </script>
 {% block js %}{% endblock %}

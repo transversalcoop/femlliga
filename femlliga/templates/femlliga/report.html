@@ -1,6 +1,6 @@
 {% extends "femlliga/_base_template.html" %}
 
-{% from 'femlliga/_macros.html' import leaflet_css, leaflet_js, modal, page_title, arrow_btn %}
+{% from 'femlliga/_macros.html' import leaflet_css, leaflet_js, modal, page_title, arrow_btn, osm_tile_layer %}
 
 {% block title %}{{ _("Informe") }}{% endblock %}
 
@@ -256,10 +256,7 @@ if (orgs.length > 0) {
 
   map = L.map('map').setView([lat / orgs.length, lng / orgs.length], 13);
 
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      referrerPolicy: 'strict-origin-when-cross-origin',
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
+  {{ osm_tile_layer() }}
 
   var markers = [];
   for (var i = 0; i < orgs.length; i++) {

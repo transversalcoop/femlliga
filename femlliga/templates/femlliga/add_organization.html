@@ -1,6 +1,6 @@
 {% extends "femlliga/_base_template.html" %}
 
-{% from 'femlliga/_macros.html' import input_classes, input_value, textarea_value, input_feedback, form_feedback, render_select, render_multi_checkboxes, render_formset_field, render_formset_select, render_formset_delete_vue, leaflet_css, leaflet_js, vue_js, arrow_btn, arrow_btn_content, page_title %}
+{% from 'femlliga/_macros.html' import input_classes, input_value, textarea_value, input_feedback, form_feedback, render_select, render_multi_checkboxes, render_formset_field, render_formset_select, render_formset_delete_vue, leaflet_css, leaflet_js, vue_js, arrow_btn, arrow_btn_content, page_title, osm_tile_layer %}
 
 {% block css %}{{ leaflet_css() }}{% endblock %}
 
@@ -166,10 +166,7 @@
 var mediaTypesPlaceholdersMap = JSON.parse(document.getElementById('media-types-placeholders-data').textContent);
 var map = L.map('citymap').setView([39.98606316571185, -0.03754693138659535], 15);
 
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    referrerPolicy: 'strict-origin-when-cross-origin',
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-}).addTo(map);
+{{ osm_tile_layer() }}
 
 var marker;
 {% if form.cleaned_data and form.cleaned_data["lat"] and form.cleaned_data["lng"] %}

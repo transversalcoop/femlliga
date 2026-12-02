@@ -13,6 +13,24 @@ aChangelog](https://keepachangelog.com/en/1.0.0/), i el projecte s'adhereix al
 ### Changed
 
 
+## [1.2.5] - 2026-12-02
+
+### Added
+
+- S'ha afegit una nova categoria de recursos, «Igualtat i Feminismes», amb etiquetes noves
+- S'han afegit al peu de pàgina els logotips de Bolangera, com a entitat i de la Diputació de Castelló, com a entitat col·laboradora
+
+### Changed
+
+- S'ha redissenyat el peu de pàgina
+- La política de referents passa a ser configurable, amb el valor «strict-origin-when-cross-origin» per defecte
+- La imatge Docker ara recull els fitxers estàtics en el moment de construir-se
+
+### Fixed
+
+- El botó «Continua amb Google» de les pàgines d'inici de sessió i de registre ja no provoca un error quan no hi ha cap aplicació social configurada
+
+
 ## [1.2.4] - 2025-10-25
 
 ### Removed

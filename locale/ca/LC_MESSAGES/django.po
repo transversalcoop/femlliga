@@ -7,17 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2025-06-16 08:41+0000\n"
+"POT-Creation-Date: 2026-11-27 08:54+0100\n"
 "PO-Revision-Date: 2025-06-16 10:41+0200\n"
 "Last-Translator: \n"
-"Language-Team: ca <LL@li.org>\n"
 "Language: ca\n"
+"Language-Team: ca <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.17.0\n"
-"X-Generator: Poedit 3.2.2\n"
 
 #: femlliga/constants.py:3
 msgid "Fem lliga!"
@@ -189,7 +188,7 @@ msgstr "Accessibilitat"
 msgid "Diversitat funcional"
 msgstr "Diversitat funcional"
 
-#: femlliga/constants.py:70 femlliga/constants.py:99
+#: femlliga/constants.py:70 femlliga/constants.py:100
 msgid "Altres"
 msgstr "Altres"
 
@@ -249,337 +248,397 @@ msgstr "Materials"
 msgid "Aliances"
 msgstr "Aliances"
 
-#: femlliga/constants.py:117
-msgid "Espais on poder celebrar actes o desenvolupar l'activitat diària"
-msgstr "Espais on poder celebrar actes o desenvolupar l'activitat diària"
-
-#: femlliga/constants.py:118
-msgid "Serveis necessaris per desenvolupar l'activitat"
-msgstr "Serveis necessaris per desenvolupar l'activitat"
-
-#: femlliga/constants.py:119
-msgid "Formacions, assessoraments i acompanyaments"
-msgstr "Formacions, assessoraments i acompanyaments"
-
-#: femlliga/constants.py:121
-msgid ""
-"Material pedagògic i de sensibilització, d'exposicions, de fires, bibliogràfic, "
-"pamflets, cartells, material esportiu, de cuina, mobles, ferramentes o d'altres"
-msgstr ""
-"Material pedagògic i de sensibilització, d'exposicions, de fires, bibliogràfic, "
-"pamflets, cartells, material esportiu, de cuina, mobles, ferramentes o d'altres"
-
-#: femlliga/constants.py:123
-msgid "Intercooperació, col·laboracions i creació de xarxes"
-msgstr "Intercooperació, col·laboracions i creació de xarxes"
-
-#: femlliga/constants.py:124
-msgid "Altres possibilitats que no encaixen en les categories anteriors"
-msgstr "Altres possibilitats que no encaixen en les categories anteriors"
-
-#: femlliga/constants.py:129
-msgid "Espai de treball d'oficina"
-msgstr "Espai de treball d'oficina"
-
-#: femlliga/constants.py:131
-msgid "Espai per a reunions"
-msgstr "Espai per a reunions"
-
-#: femlliga/constants.py:132
-msgid "Espai per a actes"
-msgstr "Espai per a actes"
-
-#: femlliga/constants.py:133
-msgid "Aula de formació"
-msgstr "Aula de formació"
-
-#: femlliga/constants.py:134
-msgid "Taller"
-msgstr "Taller"
-
-#: femlliga/constants.py:135
-msgid "Magatzem"
-msgstr "Magatzem"
-
-#: femlliga/constants.py:138
-msgid "Digitalització"
-msgstr "Digitalització"
-
-#: femlliga/constants.py:139
-msgid "Relacions amb l'administració"
-msgstr "Relacions amb l'administració"
-
-#: femlliga/constants.py:140
+#: femlliga/constants.py:99 femlliga/constants.py:143
 msgid "Igualtat i Feminismes"
 msgstr "Igualtat i Feminismes"
 
+#: femlliga/constants.py:119
+msgid "Espais on poder celebrar actes o desenvolupar l'activitat diària"
+msgstr "Espais on poder celebrar actes o desenvolupar l'activitat diària"
+
+#: femlliga/constants.py:120
+msgid "Serveis necessaris per desenvolupar l'activitat"
+msgstr "Serveis necessaris per desenvolupar l'activitat"
+
+#: femlliga/constants.py:121
+msgid "Formacions, assessoraments i acompanyaments"
+msgstr "Formacions, assessoraments i acompanyaments"
+
+#: femlliga/constants.py:123
+msgid ""
+"Material pedagògic i de sensibilització, d'exposicions, de fires, "
+"bibliogràfic, pamflets, cartells, material esportiu, de cuina, mobles, "
+"ferramentes o d'altres"
+msgstr ""
+"Material pedagògic i de sensibilització, d'exposicions, de fires, "
+"bibliogràfic, pamflets, cartells, material esportiu, de cuina, mobles, "
+"ferramentes o d'altres"
+
+#: femlliga/constants.py:125
+msgid "Intercooperació, col·laboracions i creació de xarxes"
+msgstr "Intercooperació, col·laboracions i creació de xarxes"
+
+#: femlliga/constants.py:126
+msgid "Promoció de l'igualtat i els drets de les dones"
+msgstr "Promoció de la igualtat i els drets de les dones"
+
+#: femlliga/constants.py:127
+msgid "Altres possibilitats que no encaixen en les categories anteriors"
+msgstr "Altres possibilitats que no encaixen en les categories anteriors"
+
+#: femlliga/constants.py:132
+msgid "Espai de treball d'oficina"
+msgstr "Espai de treball d'oficina"
+
+#: femlliga/constants.py:134
+msgid "Espai per a reunions"
+msgstr "Espai per a reunions"
+
+#: femlliga/constants.py:135
+msgid "Espai per a actes"
+msgstr "Espai per a actes"
+
+#: femlliga/constants.py:136
+msgid "Aula de formació"
+msgstr "Aula de formació"
+
+#: femlliga/constants.py:137
+msgid "Taller"
+msgstr "Taller"
+
+#: femlliga/constants.py:138
+msgid "Magatzem"
+msgstr "Magatzem"
+
 #: femlliga/constants.py:141
+msgid "Digitalització"
+msgstr "Digitalització"
+
+#: femlliga/constants.py:142
+msgid "Relacions amb l'administració"
+msgstr "Relacions amb l'administració"
+
+#: femlliga/constants.py:144
 msgid "Eficiència i estalvi energètic"
 msgstr "Eficiència i estalvi energètic"
 
-#: femlliga/constants.py:142
+#: femlliga/constants.py:145
 msgid "Memòria històrica"
 msgstr "Memòria històrica"
 
-#: femlliga/constants.py:143
+#: femlliga/constants.py:146
 msgid "Arts i cultura"
 msgstr "Arts i cultura"
 
-#: femlliga/constants.py:144 femlliga/constants.py:150
+#: femlliga/constants.py:147 femlliga/constants.py:153
 msgid "Redacció de projectes"
 msgstr "Redacció de projectes"
 
-#: femlliga/constants.py:147
+#: femlliga/constants.py:150
 msgid "Comunicació"
 msgstr "Comunicació"
 
-#: femlliga/constants.py:148
+#: femlliga/constants.py:151
 msgid "Assegurances"
 msgstr "Assegurances"
 
-#: femlliga/constants.py:149
+#: femlliga/constants.py:152
 msgid "Gestoria"
 msgstr "Gestoria"
 
-#: femlliga/constants.py:151
+#: femlliga/constants.py:154
 msgid "Relacions digitals amb l'administració"
 msgstr "Relacions digitals amb l'administració"
 
-#: femlliga/constants.py:152
+#: femlliga/constants.py:155
 msgid "Participació"
 msgstr "Participació"
 
-#: femlliga/constants.py:153
+#: femlliga/constants.py:156
 msgid "Reparació, manteniment i reutilització"
 msgstr "Reparació, manteniment i reutilització"
 
-#: femlliga/constants.py:157
+#: femlliga/constants.py:160
 msgid "Material d'esdeveniments, fires i exposicions"
 msgstr "Material d'esdeveniments, fires i exposicions"
 
-#: femlliga/constants.py:158
+#: femlliga/constants.py:161
 msgid "Vehicle"
 msgstr "Vehicle"
 
-#: femlliga/constants.py:159
+#: femlliga/constants.py:162
 msgid "Mobiliari"
 msgstr "Mobiliari"
 
-#: femlliga/constants.py:161
+#: femlliga/constants.py:164
 msgid "Material de cuina"
 msgstr "Material de cuina"
 
-#: femlliga/constants.py:162
+#: femlliga/constants.py:165
 msgid "Material d'acampada"
 msgstr "Material d'acampada"
 
-#: femlliga/constants.py:163
+#: femlliga/constants.py:166
 msgid "Material de bricolatge"
 msgstr "Material de bricolatge"
 
-#: femlliga/constants.py:164
+#: femlliga/constants.py:167
 msgid "Material esportiu"
 msgstr "Material esportiu"
 
-#: femlliga/constants.py:165
+#: femlliga/constants.py:168
 msgid "Material pedagògic i de sensibilització"
 msgstr "Material pedagògic i de sensibilització"
 
-#: femlliga/constants.py:168
+#: femlliga/constants.py:171
 msgid "Col·laboració en projectes"
 msgstr "Col·laboració en projectes"
 
-#: femlliga/constants.py:169
+#: femlliga/constants.py:172
 msgid "Voluntariat"
 msgstr "Voluntariat"
 
-#: femlliga/constants.py:170
+#: femlliga/constants.py:173
 msgid "Difusió"
 msgstr "Difusió"
 
-#: femlliga/constants.py:171
+#: femlliga/constants.py:174
 msgid "Suport econòmic"
 msgstr "Suport econòmic"
 
-#: femlliga/constants.py:172
+#: femlliga/constants.py:175
 msgid "Derivació d'usuàries"
 msgstr "Derivació d'usuàries"
 
-#: femlliga/constants.py:173
+#: femlliga/constants.py:176
 msgid "Xarxes i grups de suport"
 msgstr "Xarxes i grups de suport"
 
-#: femlliga/constants.py:174
+#: femlliga/constants.py:177
 msgid "Estratègia i protocols conjunts"
 msgstr "Estratègia i protocols conjunts"
 
+#: femlliga/constants.py:181
+msgid "Plans i estratègies d'igualtat"
+msgstr "Plans i estratègies d'igualtat"
+
+#: femlliga/constants.py:182
+msgid "Comunicació inclusiva i no sexista"
+msgstr "Comunicació inclusiva i no sexista"
+
+#: femlliga/constants.py:183
+msgid "Prevenció de violències masclistes"
+msgstr "Prevenció de violències masclistes"
+
 #: femlliga/constants.py:184
+msgid "Gestió emocional i resolució de conflictes"
+msgstr "Gestió emocional i resolució de conflictes"
+
+#: femlliga/constants.py:185
+msgid "Participació i governança inclusiva"
+msgstr "Participació i governança inclusiva"
+
+#: femlliga/constants.py:186
+msgid "Conciliació i corresponsabilitat"
+msgstr "Conciliació i corresponsabilitat"
+
+#: femlliga/constants.py:187
+msgid "Formació en igualtat i feminismes"
+msgstr "Formació en igualtat i feminismes"
+
+#: femlliga/constants.py:188
+msgid "Protocols i bones pràctiques en relació a la igualtat"
+msgstr "Protocols i bones pràctiques en relació a la igualtat"
+
+#: femlliga/constants.py:189
+msgid "Perspectiva feminista aplicada (ulleres liles)"
+msgstr "Perspectiva feminista aplicada (ulleres liles)"
+
+#: femlliga/constants.py:190
+msgid "Interseccionalitat"
+msgstr "Interseccionalitat"
+
+#: femlliga/constants.py:191
+msgid "Diversitat sexual i de gènere"
+msgstr "Diversitat sexual i de gènere"
+
+#: femlliga/constants.py:192
+msgid "Masculinitats"
+msgstr "Masculinitats"
+
+#: femlliga/constants.py:193
+msgid "Coeducació"
+msgstr "Coeducació"
+
+#: femlliga/constants.py:203
 msgid "Aliances - Crida a voluntariat"
 msgstr "Aliances - Crida a voluntariat"
 
-#: femlliga/constants.py:193
+#: femlliga/constants.py:212
 msgid ""
 "Una bona descripció inclourà informació com on s'ha de desenvolupar el "
-"voluntariat, en quines dates, si hi ha algun tipus de requisit o inscripció "
-"necessària, i una breu descripció de la feina que es desenvoluparà"
+"voluntariat, en quines dates, si hi ha algun tipus de requisit o "
+"inscripció necessària, i una breu descripció de la feina que es "
+"desenvoluparà"
 msgstr ""
 "Una bona descripció inclourà informació com on s'ha de desenvolupar el "
-"voluntariat, en quines dates, si hi ha algun tipus de requisit o inscripció "
-"necessària, i una breu descripció de la feina que es desenvoluparà"
+"voluntariat, en quines dates, si hi ha algun tipus de requisit o "
+"inscripció necessària, i una breu descripció de la feina que es "
+"desenvoluparà"
 
-#: femlliga/constants.py:202
+#: femlliga/constants.py:221
 msgid "espai de treball d'oficina"
 msgstr "espai de treball d'oficina"
 
-#: femlliga/constants.py:203
+#: femlliga/constants.py:222
 msgid "espai per a reunions"
 msgstr "espai per a reunions"
 
-#: femlliga/constants.py:204
+#: femlliga/constants.py:223
 msgid "espai per a actes"
 msgstr "espai per a actes"
 
-#: femlliga/constants.py:205
+#: femlliga/constants.py:224
 msgid "aula de formació"
 msgstr "aula de formació"
 
-#: femlliga/constants.py:206
+#: femlliga/constants.py:225
 msgid "taller"
 msgstr "taller"
 
-#: femlliga/constants.py:207
+#: femlliga/constants.py:226
 msgid "magatzem"
 msgstr "magatzem"
 
-#: femlliga/constants.py:208
+#: femlliga/constants.py:227
 msgid "formació en digitalització"
 msgstr "formació en digitalització"
 
-#: femlliga/constants.py:210
+#: femlliga/constants.py:229
 msgid "formació en relacions amb l'administració"
 msgstr "formació en relacions amb l'administració"
 
-#: femlliga/constants.py:212
+#: femlliga/constants.py:231
 msgid "formació en igualtat i feminismes"
 msgstr "formació en igualtat i feminismes"
 
-#: femlliga/constants.py:214
+#: femlliga/constants.py:233
 msgid "formació en eficiència i estalvi energètic"
 msgstr "formació en eficiència i estalvi energètic"
 
-#: femlliga/constants.py:216
+#: femlliga/constants.py:235
 msgid "formació en memòria històrica"
 msgstr "formació en memòria històrica"
 
-#: femlliga/constants.py:217
+#: femlliga/constants.py:236
 msgid "formació en arts i cultura"
 msgstr "formació en arts i cultura"
 
-#: femlliga/constants.py:218
+#: femlliga/constants.py:237
 msgid "formació en redacció de projectes"
 msgstr "formació en redacció de projectes"
 
-#: femlliga/constants.py:219
+#: femlliga/constants.py:238
 msgid "ajuda amb la comunicació"
 msgstr "ajuda amb la comunicació"
 
-#: femlliga/constants.py:220
+#: femlliga/constants.py:239
 msgid "servei d'assegurances"
 msgstr "servei d'assegurances"
 
-#: femlliga/constants.py:221
+#: femlliga/constants.py:240
 msgid "servei de gestoria"
 msgstr "servei de gestoria"
 
-#: femlliga/constants.py:222
+#: femlliga/constants.py:241
 msgid "ajuda amb la redacció de projectes"
 msgstr "ajuda amb la redacció de projectes"
 
-#: femlliga/constants.py:224
+#: femlliga/constants.py:243
 msgid "ajuda amb les relacions digitals amb l'administració"
 msgstr "ajuda amb les relacions digitals amb l'administració"
 
-#: femlliga/constants.py:226
+#: femlliga/constants.py:245
 msgid "ajuda amb projectes de participació"
 msgstr "ajuda amb projectes de participació"
 
-#: femlliga/constants.py:228
+#: femlliga/constants.py:247
 msgid "servei de reparació, manteniment i reutilització"
 msgstr "servei de reparació, manteniment i reutilització"
 
-#: femlliga/constants.py:231
+#: femlliga/constants.py:250
 msgid "material d'esdeveniments, fires i exposicions"
 msgstr "material d'esdeveniments, fires i exposicions"
 
-#: femlliga/constants.py:233
+#: femlliga/constants.py:252
 msgid "vehicle"
 msgstr "vehicle"
 
-#: femlliga/constants.py:234
+#: femlliga/constants.py:253
 msgid "mobiliari"
 msgstr "mobiliari"
 
-#: femlliga/constants.py:235
+#: femlliga/constants.py:254
 msgid "material de cuina"
 msgstr "material de cuina"
 
-#: femlliga/constants.py:236
+#: femlliga/constants.py:255
 msgid "material d'acampada"
 msgstr "material d'acampada"
 
-#: femlliga/constants.py:237
+#: femlliga/constants.py:256
 msgid "material de bricolatge"
 msgstr "material de bricolatge"
 
-#: femlliga/constants.py:238
+#: femlliga/constants.py:257
 msgid "material esportiu"
 msgstr "material esportiu"
 
-#: femlliga/constants.py:239
+#: femlliga/constants.py:258
 msgid "material pedagògic i de sensibilització"
 msgstr "material pedagògic i de sensibilització"
 
-#: femlliga/constants.py:240
+#: femlliga/constants.py:259
 msgid "col·laboració en projectes"
 msgstr "col·laboració en projectes"
 
-#: femlliga/constants.py:241
+#: femlliga/constants.py:260
 msgid "voluntariat"
 msgstr "voluntariat"
 
-#: femlliga/constants.py:242
+#: femlliga/constants.py:261
 msgid "difusió"
 msgstr "difusió"
 
-#: femlliga/constants.py:243
+#: femlliga/constants.py:262
 msgid "suport econòmic"
 msgstr "suport econòmic"
 
-#: femlliga/constants.py:244
+#: femlliga/constants.py:263
 msgid "derivació d'usuàries"
 msgstr "derivació d'usuàries"
 
-#: femlliga/constants.py:245
+#: femlliga/constants.py:264
 msgid "xarxes i grups de suport"
 msgstr "xarxes i grups de suport"
 
-#: femlliga/constants.py:246
+#: femlliga/constants.py:265
 msgid "estratègia i protocols conjunts"
 msgstr "estratègia i protocols conjunts"
 
-#: femlliga/constants.py:265
+#: femlliga/constants.py:284
 msgid "Quin tipus de local necessiteu?"
 msgstr "Quin tipus de local necessiteu?"
 
-#: femlliga/constants.py:266
+#: femlliga/constants.py:285
 msgid "Quins serveis concrets necessiteu?"
 msgstr "Quins serveis concrets necessiteu?"
 
-#: femlliga/constants.py:267
+#: femlliga/constants.py:286
 msgid "De quins temes us interessa formar-vos?"
 msgstr "De quins temes us interessa formar-vos?"
 
-#: femlliga/constants.py:268 femlliga/constants.py:269
+#: femlliga/constants.py:287 femlliga/constants.py:288
 msgid "Quina d'aquestes coses necessiteu?"
 msgstr "Quina d'aquestes coses necessiteu?"
 
@@ -750,7 +809,7 @@ msgstr "Organització"
 
 #: femlliga/models.py:201 femlliga/templates/femlliga/agreements.html:31
 #: femlliga/templates/femlliga/report.html:18
-#: femlliga/templates/femlliga/search.html:33 femlliga/views.py:1514
+#: femlliga/templates/femlliga/search.html:33 femlliga/views.py:1513
 msgid "Organitzacions"
 msgstr "Organitzacions"
 
@@ -767,7 +826,7 @@ msgstr "menys d'un km"
 msgid "menys de %(d)skm"
 msgstr "menys de %(d)skm"
 
-#: femlliga/models.py:485 femlliga/views.py:175
+#: femlliga/models.py:485 femlliga/views.py:174
 msgid "Títol"
 msgstr "Títol"
 
@@ -794,14 +853,12 @@ msgstr[1] "Hi ha %(num)s persones interessades"
 msgid "Contacte enviat el"
 msgstr "Contacte enviat el"
 
-#: femlliga/models.py:575 femlliga/templates/femlliga/contact.html:23
-#: femlliga/templates/femlliga/preferences.html:42
+#: femlliga/models.py:575 femlliga/templates/femlliga/preferences.html:42
 #: femlliga/templates/femlliga/public_announcement.html:34
 msgid "Nom"
 msgstr "Nom"
 
 #: femlliga/models.py:576 femlliga/models.py:657 femlliga/models.py:775
-#: femlliga/templates/femlliga/contact.html:26
 msgid "Missatge"
 msgstr "Missatge"
 
@@ -833,11 +890,11 @@ msgstr "Petició enviada el"
 msgid "Origen de la petició"
 msgstr "Origen de la petició"
 
-#: femlliga/models.py:670 femlliga/views.py:1578
+#: femlliga/models.py:670 femlliga/views.py:1577
 msgid "Necessitat"
 msgstr "Necessitat"
 
-#: femlliga/models.py:670 femlliga/views.py:1578
+#: femlliga/models.py:670 femlliga/views.py:1577
 msgid "Oferiment"
 msgstr "Oferiment"
 
@@ -884,8 +941,7 @@ msgstr "Enviat el"
 msgid "Enviat per"
 msgstr "Enviat per"
 
-#: femlliga/models.py:791 femlliga/templates/femlliga/_base.html:79
-#: femlliga/templates/femlliga/contact.html:5
+#: femlliga/models.py:791
 msgid "Contacte"
 msgstr "Contacte"
 
@@ -905,96 +961,75 @@ msgstr "Paraula bloquejada"
 msgid "Paraules bloquejades"
 msgstr "Paraules bloquejades"
 
-#: femlliga/utils.py:268
+#: femlliga/utils.py:267
 msgid "Benvingudes a Fem lliga!"
 msgstr "Benvingudes a Fem lliga!"
 
-#: femlliga/views.py:176
+#: femlliga/views.py:175
 msgid "Subtítol"
 msgstr "Subtítol"
 
-#: femlliga/views.py:177
+#: femlliga/views.py:176
 msgid "<p>Cal definir aquesta pàgina</p>"
 msgstr "<p>Cal definir aquesta pàgina</p>"
 
-#: femlliga/views.py:910
+#: femlliga/views.py:909
 msgid "Aquesta adreça ja està en ús"
 msgstr "Aquesta adreça ja està en ús"
 
-#: femlliga/views.py:940
+#: femlliga/views.py:939
 msgid "La configuració s'ha desat correctament"
 msgstr "La configuració s'ha desat correctament"
 
-#: femlliga/views.py:942
+#: femlliga/views.py:941
 msgid ". S'ha enviat un correu electrònic per confirmar la nova adreça"
 msgstr ". S'ha enviat un correu electrònic per confirmar la nova adreça"
 
-#: femlliga/views.py:981
+#: femlliga/views.py:980
 msgid "S'ha esborrat el compte i l'organització"
 msgstr "S'ha esborrat el compte i l'organització"
 
-#: femlliga/views.py:1019
+#: femlliga/views.py:1018
 #, python-format
 msgid "T'han enviat una petició per intercanviar %(resource)s"
 msgstr "T'han enviat una petició per intercanviar %(resource)s"
 
-#: femlliga/views.py:1484
+#: femlliga/views.py:1483
 msgid "Necessitats"
 msgstr "Necessitats"
 
-#: femlliga/views.py:1484
+#: femlliga/views.py:1483
 msgid "Oferiments"
 msgstr "Oferiments"
 
-#: femlliga/templates/femlliga/preferences.html:74 femlliga/views.py:1589
+#: femlliga/templates/femlliga/preferences.html:74 femlliga/views.py:1588
 msgid "Peticions pendents"
 msgstr "Peticions pendents"
 
-#: femlliga/views.py:1590
+#: femlliga/views.py:1589
 msgid "Peticions sense acord"
 msgstr "Peticions sense acord"
 
-#: femlliga/views.py:1591
+#: femlliga/views.py:1590
 msgid "Peticions amb acord"
 msgstr "Peticions amb acord"
 
-#: femlliga/views.py:1779
-#, python-format
-msgid "S'ha rebut un contacte a la web de %(name)s"
-msgstr "S'ha rebut un contacte a la web de %(name)s"
-
-#: femlliga/views.py:1781
-#, python-format
-msgid ""
-"Des del correu %(email)s envien el següent missatge:\n"
-"\n"
-"%(content)s"
-msgstr ""
-"Des del correu %(email)s envien el següent missatge:\n"
-"\n"
-"%(content)s"
-
-#: femlliga/views.py:1787
-#, python-format
-msgid "El formulari de contacte amb %(name)s s'ha enviat correctament"
-msgstr "El formulari de contacte amb %(name)s s'ha enviat correctament"
-
-#: femlliga/views.py:1883
+#: femlliga/views.py:1821
 #, python-format
 msgid "S'ha enviat el següent missatge a «%(name)s»"
 msgstr "S'ha enviat el següent missatge a «%(name)s»"
 
-#: femlliga/views.py:1898
+#: femlliga/views.py:1836
 msgid "T'han contactat per una necessitat publicada"
 msgstr "T'han contactat per una necessitat publicada"
 
-#: femlliga/views.py:1912
+#: femlliga/views.py:1850
 msgid ""
-"S'ha enviat el missatge. L'organització es posarà en contacte amb tu el més "
-"aviat possible"
+"S'ha enviat el missatge. L'organització es posarà en contacte amb tu el "
+"més aviat possible"
 msgstr ""
-"S'ha enviat el missatge. L'organització es posarà en contacte amb tu el més "
-"aviat possible"
+"S'ha enviat el missatge. L'organització es posarà en contacte amb tu el "
+"més aviat possible"
 
 #: femlliga/management/commands/send_notifications.py:44
 #, python-format
@@ -1035,11 +1070,11 @@ msgstr "Error 500"
 
 #: femlliga/templates/500.html:6
 msgid ""
-"Sembla que el servidor ha tingut un error intern i no ha pogut completar la "
-"sol·licitud."
+"Sembla que el servidor ha tingut un error intern i no ha pogut completar "
+"la sol·licitud."
 msgstr ""
-"Sembla que el servidor ha tingut un error intern i no ha pogut completar la "
-"sol·licitud."
+"Sembla que el servidor ha tingut un error intern i no ha pogut completar "
+"la sol·licitud."
 
 #: femlliga/templates/account/email_confirm.html:5
 #: femlliga/templates/account/email_confirm.html:19
@@ -1053,17 +1088,18 @@ msgstr "Confirma l'adreça de correu electrònic"
 #: femlliga/templates/account/email_confirm.html:14
 #, python-format
 msgid ""
-"Per favor confirma que <a href='mailto:%(email)s'>%(email)s</a> és una adreça de "
-"correu vàlida per a l'usuari que has creat."
+"Per favor confirma que <a href='mailto:%(email)s'>%(email)s</a> és una "
+"adreça de correu vàlida per a l'usuari que has creat."
 msgstr ""
-"Per favor confirma que <a href='mailto:%(email)s'>%(email)s</a> és una adreça de "
-"correu vàlida per a l'usuari que has creat."
+"Per favor confirma que <a href='mailto:%(email)s'>%(email)s</a> és una "
+"adreça de correu vàlida per a l'usuari que has creat."
 
 #: femlliga/templates/account/email_confirm.html:24
 msgid "Aquest enllaç de confirmació de correu electrònic ha expirat o és invàlid."
 msgstr "Aquest enllaç de confirmació de correu electrònic ha expirat o és invàlid."
 
-#: femlliga/templates/account/login.html:5 femlliga/templates/account/login.html:32
+#: femlliga/templates/account/login.html:5
+#: femlliga/templates/account/login.html:32
 #: femlliga/templates/account/signup.html:42
 #: femlliga/templates/femlliga/_base_template.html:76
 #: femlliga/templates/femlliga/_base_template.html:103
@@ -1092,13 +1128,13 @@ msgstr "He oblidat la contrasenya"
 msgid "Registra't"
 msgstr "Registra't"
 
-#: femlliga/templates/account/login.html:39
-#: femlliga/templates/account/signup.html:47
+#: femlliga/templates/account/login.html:40
+#: femlliga/templates/account/signup.html:48
 msgid "Continua amb Google"
 msgstr "Continua amb Google"
 
-#: femlliga/templates/account/login.html:39
-#: femlliga/templates/account/signup.html:47
+#: femlliga/templates/account/login.html:40
+#: femlliga/templates/account/signup.html:48
 msgid "Logo de Google"
 msgstr "Logo de Google"
 
@@ -1142,11 +1178,11 @@ msgstr "Recupera la contrasenya"
 
 #: femlliga/templates/account/password_reset.html:12
 msgid ""
-"Has perdut la contrasenya? Introdueix el teu correu electrònic i t'enviarem un "
-"correu amb un enllaç per introduir-ne una de nova."
+"Has perdut la contrasenya? Introdueix el teu correu electrònic i "
+"t'enviarem un correu amb un enllaç per introduir-ne una de nova."
 msgstr ""
-"Has perdut la contrasenya? Introdueix el teu correu electrònic i t'enviarem un "
-"correu amb un enllaç per introduir-ne una de nova."
+"Has perdut la contrasenya? Introdueix el teu correu electrònic i "
+"t'enviarem un correu amb un enllaç per introduir-ne una de nova."
 
 #: femlliga/templates/account/password_reset.html:22
 msgid "Recupera"
@@ -1158,11 +1194,11 @@ msgstr "Si us plau, contacta amb nosaltres si tens algun problema."
 
 #: femlliga/templates/account/password_reset_done.html:10
 msgid ""
-"T'hem enviat un correu electrònic. Per favor, contacta'ns si no el reps en uns "
-"minuts."
+"T'hem enviat un correu electrònic. Per favor, contacta'ns si no el reps "
+"en uns minuts."
 msgstr ""
-"T'hem enviat un correu electrònic. Per favor, contacta'ns si no el reps en uns "
-"minuts."
+"T'hem enviat un correu electrònic. Per favor, contacta'ns si no el reps "
+"en uns minuts."
 
 #: femlliga/templates/account/password_reset_from_key.html:10
 msgid "Codi incorrecte"
@@ -1171,13 +1207,13 @@ msgstr "Codi incorrecte"
 #: femlliga/templates/account/password_reset_from_key.html:12
 #, python-format
 msgid ""
-"El codi de recuperació de contrasenya és invalid, probablement perquè ja s'ha "
-"fet servir. Si us plau, sol·liciteu la <a href='%(url)s'>recuperació de "
-"contrasenya</a> de nou."
+"El codi de recuperació de contrasenya és invalid, probablement perquè ja "
+"s'ha fet servir. Si us plau, sol·liciteu la <a href='%(url)s'>recuperació"
+" de contrasenya</a> de nou."
 msgstr ""
-"El codi de recuperació de contrasenya és invalid, probablement perquè ja s'ha "
-"fet servir. Si us plau, sol·liciteu la <a href='%(url)s'>recuperació de "
-"contrasenya</a> de nou."
+"El codi de recuperació de contrasenya és invalid, probablement perquè ja "
+"s'ha fet servir. Si us plau, sol·liciteu la <a href='%(url)s'>recuperació"
+" de contrasenya</a> de nou."
 
 #: femlliga/templates/account/password_reset_from_key.html:23
 msgid "Contrasenya nova"
@@ -1211,11 +1247,11 @@ msgstr "Contrasenya (de nou)"
 #: femlliga/templates/account/signup.html:36
 #, python-format
 msgid ""
-"En registrar-te, acceptes la <a target='_blank' rel='noopener noreferrer' "
-"href='%(url)s'>política de protecció de dades</a>."
+"En registrar-te, acceptes la <a target='_blank' rel='noopener noreferrer'"
+" href='%(url)s'>política de protecció de dades</a>."
 msgstr ""
-"En registrar-te, acceptes la <a target='_blank' rel='noopener noreferrer' "
-"href='%(url)s'>política de protecció de dades</a>."
+"En registrar-te, acceptes la <a target='_blank' rel='noopener noreferrer'"
+" href='%(url)s'>política de protecció de dades</a>."
 
 #: femlliga/templates/account/verification_sent.html:5
 #: femlliga/templates/account/verification_sent.html:9
@@ -1224,35 +1260,37 @@ msgstr "Verifica el correu electrònic"
 
 #: femlliga/templates/account/verification_sent.html:10
 msgid ""
-"T'hem enviat un correu electrònic per fer la verificació. Clica a l'enllaç que "
-"hi ha al correu per completar el procés de registre. Per favor, contacta'ns si "
-"no l'has rebut en uns pocs minuts."
+"T'hem enviat un correu electrònic per fer la verificació. Clica a "
+"l'enllaç que hi ha al correu per completar el procés de registre. Per "
+"favor, contacta'ns si no l'has rebut en uns pocs minuts."
 msgstr ""
-"T'hem enviat un correu electrònic per fer la verificació. Clica a l'enllaç que "
-"hi ha al correu per completar el procés de registre. Per favor, contacta'ns si "
-"no l'has rebut en uns pocs minuts."
+"T'hem enviat un correu electrònic per fer la verificació. Clica a "
+"l'enllaç que hi ha al correu per completar el procés de registre. Per "
+"favor, contacta'ns si no l'has rebut en uns pocs minuts."
 
 #: femlliga/templates/account/email/account_already_exists_message.html:6
 #, python-format
 msgid ""
-"Has rebut aquest correu perquè tu o algu altre ha intentat registrar-se fent "
-"servir l'adreça de correu %(email)s. Tanmateix, ja existeix un compte que fa "
-"servir aquesta adreça de correu. Si te n'havies oblidat, o vols canviar la "
-"contrasenya, per favor fes clic <a href='%(url)s'>ací</a>."
+"Has rebut aquest correu perquè tu o algu altre ha intentat registrar-se "
+"fent servir l'adreça de correu %(email)s. Tanmateix, ja existeix un "
+"compte que fa servir aquesta adreça de correu. Si te n'havies oblidat, o "
+"vols canviar la contrasenya, per favor fes clic <a "
+"href='%(url)s'>ací</a>."
 msgstr ""
-"Has rebut aquest correu perquè tu o algu altre ha intentat registrar-se fent "
-"servir l'adreça de correu %(email)s. Tanmateix, ja existeix un compte que fa "
-"servir aquesta adreça de correu. Si te n'havies oblidat, o vols canviar la "
-"contrasenya, per favor fes clic <a href='%(url)s'>ací</a>."
+"Has rebut aquest correu perquè tu o algu altre ha intentat registrar-se "
+"fent servir l'adreça de correu %(email)s. Tanmateix, ja existeix un "
+"compte que fa servir aquesta adreça de correu. Si te n'havies oblidat, o "
+"vols canviar la contrasenya, per favor fes clic <a "
+"href='%(url)s'>ací</a>."
 
 #: femlliga/templates/account/email/email_confirmation_message.html:6
 #, python-format
 msgid ""
-"Has rebut aquest correu perquè s'ha registrat un usuari en %(domain)s amb "
-"aquesta adreça de correu electrònic."
+"Has rebut aquest correu perquè s'ha registrat un usuari en %(domain)s amb"
+" aquesta adreça de correu electrònic."
 msgstr ""
-"Has rebut aquest correu perquè s'ha registrat un usuari en %(domain)s amb "
-"aquesta adreça de correu electrònic."
+"Has rebut aquest correu perquè s'ha registrat un usuari en %(domain)s amb"
+" aquesta adreça de correu electrònic."
 
 #: femlliga/templates/account/email/email_confirmation_message.html:12
 #, python-format
@@ -1265,50 +1303,52 @@ msgstr ""
 
 #: femlliga/templates/account/email/password_reset_key_message.html:6
 msgid ""
-"Has rebut aquest correu perquè tu o alguna altra persona ha demanat recuperar la "
-"contrasenya del teu compte."
+"Has rebut aquest correu perquè tu o alguna altra persona ha demanat "
+"recuperar la contrasenya del teu compte."
 msgstr ""
-"Has rebut aquest correu perquè tu o alguna altra persona ha demanat recuperar la "
-"contrasenya del teu compte."
+"Has rebut aquest correu perquè tu o alguna altra persona ha demanat "
+"recuperar la contrasenya del teu compte."
 
 #: femlliga/templates/account/email/password_reset_key_message.html:12
 #, python-format
 msgid ""
-"Si no ho has demanat tu, pots ignorar aquest correu sense problema. Si vols "
-"canviar-te la contrasenya, clica aquest <a href='%(url)s'>enllaç</a>."
+"Si no ho has demanat tu, pots ignorar aquest correu sense problema. Si "
+"vols canviar-te la contrasenya, clica aquest <a "
+"href='%(url)s'>enllaç</a>."
 msgstr ""
-"Si no ho has demanat tu, pots ignorar aquest correu sense problema. Si vols "
-"canviar-te la contrasenya, clica aquest <a href='%(url)s'>enllaç</a>."
+"Si no ho has demanat tu, pots ignorar aquest correu sense problema. Si "
+"vols canviar-te la contrasenya, clica aquest <a "
+"href='%(url)s'>enllaç</a>."
 
 #: femlliga/templates/account/email/unknown_account_message.html:6
 #, python-format
 msgid ""
-"Has rebut aquest correu perquè tu o alguna altra persona ha demanar recuperar la "
-"contrasenya del compte associat amb aquest correu electrònic. Tanmateix, no "
-"tenim constància de cap usuari registrat que faça servir el correu %(email)s en "
-"la nostra base de dades."
+"Has rebut aquest correu perquè tu o alguna altra persona ha demanar "
+"recuperar la contrasenya del compte associat amb aquest correu "
+"electrònic. Tanmateix, no tenim constància de cap usuari registrat que "
+"faça servir el correu %(email)s en la nostra base de dades."
 msgstr ""
-"Has rebut aquest correu perquè tu o alguna altra persona ha demanar recuperar la "
-"contrasenya del compte associat amb aquest correu electrònic. Tanmateix, no "
-"tenim constància de cap usuari registrat que faça servir el correu %(email)s en "
-"la nostra base de dades."
+"Has rebut aquest correu perquè tu o alguna altra persona ha demanar "
+"recuperar la contrasenya del compte associat amb aquest correu "
+"electrònic. Tanmateix, no tenim constància de cap usuari registrat que "
+"faça servir el correu %(email)s en la nostra base de dades."
 
 #: femlliga/templates/account/email/unknown_account_message.html:12
 msgid ""
-"Pots ignorar aquest correu sense problema si no has sol·licitat un canvi de "
-"contrasenya."
+"Pots ignorar aquest correu sense problema si no has sol·licitat un canvi "
+"de contrasenya."
 msgstr ""
-"Pots ignorar aquest correu sense problema si no has sol·licitat un canvi de "
-"contrasenya."
+"Pots ignorar aquest correu sense problema si no has sol·licitat un canvi "
+"de contrasenya."
 
 #: femlliga/templates/account/email/unknown_account_message.html:18
 #, python-format
 msgid ""
-"Si has sigut tu qui l'has demanat, pots registrar-te fent servir aquest <a "
-"href='%(url)s'>enllaç</a>."
+"Si has sigut tu qui l'has demanat, pots registrar-te fent servir aquest "
+"<a href='%(url)s'>enllaç</a>."
 msgstr ""
-"Si has sigut tu qui l'has demanat, pots registrar-te fent servir aquest <a "
-"href='%(url)s'>enllaç</a>."
+"Si has sigut tu qui l'has demanat, pots registrar-te fent servir aquest "
+"<a href='%(url)s'>enllaç</a>."
 
 #: femlliga/templates/django/forms/widgets/multiple_input.html:2
 msgid "No hi ha cap opció disponible"
@@ -1346,46 +1386,48 @@ msgstr "compartir"
 #: femlliga/templates/email/announcement_contact_sent.html:6
 #, python-format
 msgid ""
-"S'ha enviat el teu missatge a l'organització «%(name)s», que havia publicat un "
-"anunci demanant %(option)s. Es posaran en contacte amb tu el més aviat possible "
-"per respondre't. A sota pots veure una còpia del missatge que has enviat:"
+"S'ha enviat el teu missatge a l'organització «%(name)s», que havia "
+"publicat un anunci demanant %(option)s. Es posaran en contacte amb tu el "
+"més aviat possible per respondre't. A sota pots veure una còpia del "
+"missatge que has enviat:"
 msgstr ""
-"S'ha enviat el teu missatge a l'organització «%(name)s», que havia publicat un "
-"anunci demanant %(option)s. Es posaran en contacte amb tu el més aviat possible "
-"per respondre't. A sota pots veure una còpia del missatge que has enviat:"
+"S'ha enviat el teu missatge a l'organització «%(name)s», que havia "
+"publicat un anunci demanant %(option)s. Es posaran en contacte amb tu el "
+"més aviat possible per respondre't. A sota pots veure una còpia del "
+"missatge que has enviat:"
 
 #: femlliga/templates/email/contact_received.html:6
 #, python-format
 msgid ""
-"El missatge que ens has enviat a través del formulari de contacte de %(name)s ha "
-"arribat correctament, i intentarem respondre't el més aviat possible. A sota "
-"pots veure una còpia del missatge que has enviat:"
+"El missatge que ens has enviat a través del formulari de contacte de "
+"%(name)s ha arribat correctament, i intentarem respondre't el més aviat "
+"possible. A sota pots veure una còpia del missatge que has enviat:"
 msgstr ""
-"El missatge que ens has enviat a través del formulari de contacte de %(name)s ha "
-"arribat correctament, i intentarem respondre't el més aviat possible. A sota "
-"pots veure una còpia del missatge que has enviat:"
+"El missatge que ens has enviat a través del formulari de contacte de "
+"%(name)s ha arribat correctament, i intentarem respondre't el més aviat "
+"possible. A sota pots veure una còpia del missatge que has enviat:"
 
 #: femlliga/templates/email/immediate_notification.html:6
 #, python-format
 msgid ""
 "Si voleu deixar de rebre aquestes notificacions, ho podeu configurar <a "
-"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, secció de "
-"Notificacions immediates."
+"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, "
+"secció de Notificacions immediates."
 msgstr ""
 "Si voleu deixar de rebre aquestes notificacions, ho podeu configurar <a "
-"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, secció de "
-"Notificacions immediates."
+"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, "
+"secció de Notificacions immediates."
 
 #: femlliga/templates/email/notify_announcement_communication_received.html:9
 #, python-format
 msgid ""
-"Us enviem aquest missatge des de %(site)s ja que %(name)s, amb correu electrònic "
-"<strong>%(solicitor)s</strong> us ha enviat un missatge en referència al vostre "
-"anunci sol·licitant %(option)s, amb aquest missatge:"
+"Us enviem aquest missatge des de %(site)s ja que %(name)s, amb correu "
+"electrònic <strong>%(solicitor)s</strong> us ha enviat un missatge en "
+"referència al vostre anunci sol·licitant %(option)s, amb aquest missatge:"
 msgstr ""
-"Us enviem aquest missatge des de %(site)s ja que %(name)s, amb correu electrònic "
-"<strong>%(solicitor)s</strong> us ha enviat un missatge en referència al vostre "
-"anunci sol·licitant %(option)s, amb aquest missatge:"
+"Us enviem aquest missatge des de %(site)s ja que %(name)s, amb correu "
+"electrònic <strong>%(solicitor)s</strong> us ha enviat un missatge en "
+"referència al vostre anunci sol·licitant %(option)s, amb aquest missatge:"
 
 #: femlliga/templates/email/notify_announcement_communication_received.html:20
 #: femlliga/templates/email/notify_communication_received.html:22
@@ -1396,11 +1438,11 @@ msgstr "Podeu entrar a <a href='%(url)s'>%(site)s</a> per seguir la conversa."
 #: femlliga/templates/email/notify_communication_received.html:9
 #, python-format
 msgid ""
-"Us enviem aquest missatge des de %(name)s ja que <strong>%(solicitor)s</strong> "
-"us ha demanat"
+"Us enviem aquest missatge des de %(name)s ja que "
+"<strong>%(solicitor)s</strong> us ha demanat"
 msgstr ""
-"Us enviem aquest missatge des de %(name)s ja que <strong>%(solicitor)s</strong> "
-"us ha demanat"
+"Us enviem aquest missatge des de %(name)s ja que "
+"<strong>%(solicitor)s</strong> us ha demanat"
 
 #: femlliga/templates/email/notify_communication_received.html:11
 msgid "amb aquest missatge:"
@@ -1409,22 +1451,22 @@ msgstr "amb aquest missatge:"
 #: femlliga/templates/email/periodic_notification.html:8
 #, python-format
 msgid ""
-"Us enviem aquest missatge des de %(name)s ja que teniu novetats que podeu "
-"consultar."
+"Us enviem aquest missatge des de %(name)s ja que teniu novetats que podeu"
+" consultar."
 msgstr ""
-"Us enviem aquest missatge des de %(name)s ja que teniu novetats que podeu "
-"consultar."
+"Us enviem aquest missatge des de %(name)s ja que teniu novetats que podeu"
+" consultar."
 
 #: femlliga/templates/email/periodic_notification.html:28
 #, python-format
 msgid ""
 "Si voleu deixar de rebre aquestes notificacions, ho podeu configurar <a "
-"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, secció de "
-"Notificacions periòdiques."
+"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, "
+"secció de Notificacions periòdiques."
 msgstr ""
 "Si voleu deixar de rebre aquestes notificacions, ho podeu configurar <a "
-"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, secció de "
-"Notificacions periòdiques."
+"href='%(url)s'>dins de l'aplicació</a>, a la pàgina de Preferències, "
+"secció de Notificacions periòdiques."
 
 #: femlliga/templates/email/periodic_notification.html:36
 msgid "Us han fet una petició de col·laboració..."
@@ -1432,11 +1474,11 @@ msgstr "Us han fet una petició de col·laboració..."
 
 #: femlliga/templates/email/periodic_notification.html:39
 msgid ""
-"Hi ha organitzacions que us han fet una petició d'intercanvi a través de la "
-"plataforma i estan esperant la vostra resposta."
+"Hi ha organitzacions que us han fet una petició d'intercanvi a través de "
+"la plataforma i estan esperant la vostra resposta."
 msgstr ""
-"Hi ha organitzacions que us han fet una petició d'intercanvi a través de la "
-"plataforma i estan esperant la vostra resposta."
+"Hi ha organitzacions que us han fet una petició d'intercanvi a través de "
+"la plataforma i estan esperant la vostra resposta."
 
 #: femlliga/templates/email/periodic_notification.html:40
 #, python-format
@@ -1448,9 +1490,11 @@ msgstr[1] "Teniu %(num)d peticions pendents, no els feu "
 #: femlliga/templates/email/periodic_notification.html:41
 #, python-format
 msgid ""
-"esperar més i entreu a <a href='%(url)s'>%(name)s</a> per seguir la conversa:"
+"esperar més i entreu a <a href='%(url)s'>%(name)s</a> per seguir la "
+"conversa:"
 msgstr ""
-"esperar més i entreu a <a href='%(url)s'>%(name)s</a> per seguir la conversa:"
+"esperar més i entreu a <a href='%(url)s'>%(name)s</a> per seguir la "
+"conversa:"
 
 #: femlliga/templates/email/periodic_notification.html:46
 #, python-format
@@ -1465,31 +1509,36 @@ msgstr "Possibles lligues"
 #: femlliga/templates/email/periodic_notification.html:57
 #, python-format
 msgid ""
-"Sabeu que hi ha organitzacions que podrien cobrir les vostres necessitats? Només "
-"cal que entreu a la <a href='%(url)s'>plataforma</a>, al menú de «Has lligat», i "
-"envieu un missatge a l'entitat que preferiu."
+"Sabeu que hi ha organitzacions que podrien cobrir les vostres "
+"necessitats? Només cal que entreu a la <a href='%(url)s'>plataforma</a>, "
+"al menú de «Has lligat», i envieu un missatge a l'entitat que preferiu."
 msgstr ""
-"Sabeu que hi ha organitzacions que podrien cobrir les vostres necessitats? Només "
-"cal que entreu a la <a href='%(url)s'>plataforma</a>, al menú de «Has lligat», i "
-"envieu un missatge a l'entitat que preferiu."
+"Sabeu que hi ha organitzacions que podrien cobrir les vostres "
+"necessitats? Només cal que entreu a la <a href='%(url)s'>plataforma</a>, "
+"al menú de «Has lligat», i envieu un missatge a l'entitat que preferiu."
 
 #: femlliga/templates/email/periodic_notification.html:63
 #, python-format
 msgid ""
-"Entre altres, hi ha una entitat que <strong>també necessita %(name)s</strong>,"
+"Entre altres, hi ha una entitat que <strong>també necessita "
+"%(name)s</strong>,"
 msgid_plural ""
-"Entre altres, hi ha %(num)d entitats que <strong>també necessiten %(name)s</"
-"strong>,"
+"Entre altres, hi ha %(num)d entitats que <strong>també necessiten "
+"%(name)s</strong>,"
 msgstr[0] ""
-"Entre altres, hi ha una entitat que <strong>també necessita %(name)s</strong>,"
+"Entre altres, hi ha una entitat que <strong>també necessita "
+"%(name)s</strong>,"
 msgstr[1] ""
-"Entre altres, hi ha %(num)d entitats que <strong>també necessiten %(name)s</"
-"strong>,"
+"Entre altres, hi ha %(num)d entitats que <strong>també necessiten "
+"%(name)s</strong>,"
 
 #: femlliga/templates/email/periodic_notification.html:64
-msgid "com vosaltres. Podeu contactar amb elles per buscar solucions conjuntament."
+msgid ""
+"com vosaltres. Podeu contactar amb elles per buscar solucions "
+"conjuntament."
 msgstr ""
-"com vosaltres. Podeu contactar amb elles per buscar solucions conjuntament."
+"com vosaltres. Podeu contactar amb elles per buscar solucions "
+"conjuntament."
 
 #: femlliga/templates/email/periodic_notification.html:71
 msgid "També"
@@ -1522,32 +1571,36 @@ msgstr "Novetats a la plataforma!"
 #: femlliga/templates/email/periodic_notification.html:84
 #, python-format
 msgid ""
-"%(name)s està en constant evolució. En els darrers mesos, hem afegit nous "
-"recursos, més organitzacions s'han donat d'alta, i altres han actualitzat les "
-"seues necessitats. No us les perdeu i visiteu <a href='%(url)s'>%(domain)s</a>! "
-"Us enviem un xicotet resum:"
+"%(name)s està en constant evolució. En els darrers mesos, hem afegit nous"
+" recursos, més organitzacions s'han donat d'alta, i altres han "
+"actualitzat les seues necessitats. No us les perdeu i visiteu <a "
+"href='%(url)s'>%(domain)s</a>! Us enviem un xicotet resum:"
 msgstr ""
-"%(name)s està en constant evolució. En els darrers mesos, hem afegit nous "
-"recursos, més organitzacions s'han donat d'alta, i altres han actualitzat les "
-"seues necessitats. No us les perdeu i visiteu <a href='%(url)s'>%(domain)s</a>! "
-"Us enviem un xicotet resum:"
+"%(name)s està en constant evolució. En els darrers mesos, hem afegit nous"
+" recursos, més organitzacions s'han donat d'alta, i altres han "
+"actualitzat les seues necessitats. No us les perdeu i visiteu <a "
+"href='%(url)s'>%(domain)s</a>! Us enviem un xicotet resum:"
 
 #: femlliga/templates/email/welcome.html:6
 #, python-format
 msgid ""
-"Des de l'equip de Fem lliga! us agraïm a totes les membres de %(name)s que "
-"confieu en nosaltres i us hagueu volgut inscriure a la nostra plataforma."
+"Des de l'equip de Fem lliga! us agraïm a totes les membres de %(name)s "
+"que confieu en nosaltres i us hagueu volgut inscriure a la nostra "
+"plataforma."
 msgstr ""
-"Des de l'equip de Fem lliga! us agraïm a totes les membres de %(name)s que "
-"confieu en nosaltres i us hagueu volgut inscriure a la nostra plataforma."
+"Des de l'equip de Fem lliga! us agraïm a totes les membres de %(name)s "
+"que confieu en nosaltres i us hagueu volgut inscriure a la nostra "
+"plataforma."
 
 #: femlliga/templates/email/welcome.html:12
 msgid ""
-"Adjunt a aquest correu podeu trobar el Segell Fem lliga!, que podeu publicar a "
-"la vostra web perquè altres organitzacions puguen saber que us poden trobar ací."
+"Adjunt a aquest correu podeu trobar el Segell Fem lliga!, que podeu "
+"publicar a la vostra web perquè altres organitzacions puguen saber que us"
+" poden trobar ací."
 msgstr ""
-"Adjunt a aquest correu podeu trobar el Segell Fem lliga!, que podeu publicar a "
-"la vostra web perquè altres organitzacions puguen saber que us poden trobar ací."
+"Adjunt a aquest correu podeu trobar el Segell Fem lliga!, que podeu "
+"publicar a la vostra web perquè altres organitzacions puguen saber que us"
+" poden trobar ací."
 
 #: femlliga/templates/femlliga/_base.html:33
 msgid "Salta al contingut principal"
@@ -1573,47 +1626,47 @@ msgstr "Política de protecció de dades"
 msgid "Preguntes freqüents"
 msgstr "Preguntes freqüents"
 
-#: femlliga/templates/femlliga/_base.html:83
+#: femlliga/templates/femlliga/_base.html:82
 msgid "CONTACTE"
 msgstr "CONTACTE"
 
-#: femlliga/templates/femlliga/_base.html:85
+#: femlliga/templates/femlliga/_base.html:84
 msgid "Correu electrònic:"
 msgstr "Correu electrònic:"
 
-#: femlliga/templates/femlliga/_base.html:87
+#: femlliga/templates/femlliga/_base.html:86
 msgid "Enllaços"
 msgstr "Enllaços"
 
-#: femlliga/templates/femlliga/_base.html:88
+#: femlliga/templates/femlliga/_base.html:87
 msgid "Les imatges emprades pertanyen a"
 msgstr "Les imatges emprades pertanyen a"
 
-#: femlliga/templates/femlliga/_base.html:89
+#: femlliga/templates/femlliga/_base.html:88
 msgid ""
-"Web creada amb <a target='_blank' rel='noopener noreferrer' href='https://github."
-"com/transversalcoop/femlliga'>programari lliure</a>"
+"Web creada amb <a target='_blank' rel='noopener noreferrer' "
+"href='https://github.com/transversalcoop/femlliga'>programari lliure</a>"
 msgstr ""
-"Web creada amb <a target='_blank' rel='noopener noreferrer' href='https://github."
-"com/transversalcoop/femlliga'>programari lliure</a>"
+"Web creada amb <a target='_blank' rel='noopener noreferrer' "
+"href='https://github.com/transversalcoop/femlliga'>programari lliure</a>"
 
-#: femlliga/templates/femlliga/_base.html:94
+#: femlliga/templates/femlliga/_base.html:93
 msgid "Un projecte desenvolupat per"
 msgstr "Un projecte desenvolupat per"
 
-#: femlliga/templates/femlliga/_base.html:96
+#: femlliga/templates/femlliga/_base.html:95
 msgid "Logo de la Cooperativa Transversal"
 msgstr "Logo de la Cooperativa Transversal"
 
-#: femlliga/templates/femlliga/_base.html:99
+#: femlliga/templates/femlliga/_base.html:98
 msgid "Amb el suport de"
 msgstr "Amb el suport de"
 
-#: femlliga/templates/femlliga/_base.html:101
+#: femlliga/templates/femlliga/_base.html:100
 msgid "Logo del ministeri de drets socials, consum i agenda 2030"
 msgstr "Logo del ministeri de drets socials, consum i agenda 2030"
 
-#: femlliga/templates/femlliga/_base.html:104
+#: femlliga/templates/femlliga/_base.html:103
 msgid "Logo de l'Ajuntament de Castelló"
 msgstr "Logo de l'Ajuntament de Castelló"
 
@@ -1636,11 +1689,11 @@ msgstr "Entitat"
 
 #: femlliga/templates/femlliga/_base_template.html:42
 msgid ""
-"Des d'aquesta pàgina podeu veure amb qui heu fet lliga i podeu intercanviar "
-"recursos"
+"Des d'aquesta pàgina podeu veure amb qui heu fet lliga i podeu "
+"intercanviar recursos"
 msgstr ""
-"Des d'aquesta pàgina podeu veure amb qui heu fet lliga i podeu intercanviar "
-"recursos"
+"Des d'aquesta pàgina podeu veure amb qui heu fet lliga i podeu "
+"intercanviar recursos"
 
 #: femlliga/templates/femlliga/_base_template.html:44
 msgid "Has lligat?"
@@ -1656,19 +1709,19 @@ msgstr "Descobreix"
 
 #: femlliga/templates/femlliga/_base_template.html:55
 msgid ""
-"Des d'aquesta pàgina podeu veure les peticions d'intercanvi que heu enviat i "
-"rebut"
+"Des d'aquesta pàgina podeu veure les peticions d'intercanvi que heu "
+"enviat i rebut"
 msgstr ""
-"Des d'aquesta pàgina podeu veure les peticions d'intercanvi que heu enviat i "
-"rebut"
+"Des d'aquesta pàgina podeu veure les peticions d'intercanvi que heu "
+"enviat i rebut"
 
 #: femlliga/templates/femlliga/_base_template.html:61
 msgid ""
-"Des d'aquesta pàgina podeu publicar anuncis visibles per persones externes a la "
-"plataforma"
+"Des d'aquesta pàgina podeu publicar anuncis visibles per persones "
+"externes a la plataforma"
 msgstr ""
-"Des d'aquesta pàgina podeu publicar anuncis visibles per persones externes a la "
-"plataforma"
+"Des d'aquesta pàgina podeu publicar anuncis visibles per persones "
+"externes a la plataforma"
 
 #: femlliga/templates/femlliga/_base_template.html:63
 #: femlliga/templates/femlliga/announcements.html:5
@@ -1709,13 +1762,12 @@ msgid "Recoi!"
 msgstr "Recoi!"
 
 #: femlliga/templates/femlliga/_error.html:25
-#, python-format
 msgid ""
-"Sentim molt la molèstia. Pots tornar a intentar el que estaves fent, o, si "
-"l'error continua, <a href='%(url)s'>contactar amb nosaltres</a>"
+"Sentim molt la molèstia. Pots tornar a intentar el que estaves fent, o, "
+"si l'error continua, <a href='#contact'>contactar amb nosaltres</a>"
 msgstr ""
-"Sentim molt la molèstia. Pots tornar a intentar el que estaves fent, o, si "
-"l'error continua, <a href='%(url)s'>contactar amb nosaltres</a>"
+"Sentim molt la molèstia. Pots tornar a intentar el que estaves fent, o, "
+"si l'error continua, <a href='#contact'>contactar amb nosaltres</a>"
 
 #: femlliga/templates/femlliga/_error.html:28
 msgid "Ves a la pàgina d'inici"
@@ -1730,18 +1782,18 @@ msgstr ""
 "contrasenya en la pantalla."
 
 #: femlliga/templates/femlliga/_macros.html:92
-#: femlliga/templates/femlliga/_macros.html:524
+#: femlliga/templates/femlliga/_macros.html:529
 msgid "Observacions:"
 msgstr "Observacions:"
 
 #: femlliga/templates/femlliga/_macros.html:100
-#: femlliga/templates/femlliga/_macros.html:517
+#: femlliga/templates/femlliga/_macros.html:522
 #: femlliga/templates/femlliga/resources-wizard.html:99
 msgid "Producte o servei remunerat"
 msgstr "Producte o servei remunerat"
 
 #: femlliga/templates/femlliga/_macros.html:103
-#: femlliga/templates/femlliga/_macros.html:520
+#: femlliga/templates/femlliga/_macros.html:525
 #: femlliga/templates/femlliga/resources-wizard.html:107
 msgid "Local accessible"
 msgstr "Local accessible"
@@ -1796,86 +1848,86 @@ msgstr "Forma jurídica"
 msgid "Àmbits de treball"
 msgstr "Àmbits de treball"
 
-#: femlliga/templates/femlliga/_macros.html:463
+#: femlliga/templates/femlliga/_macros.html:468
 msgid "ofereix"
 msgstr "ofereix"
 
-#: femlliga/templates/femlliga/_macros.html:464
+#: femlliga/templates/femlliga/_macros.html:469
 #: femlliga/templates/femlliga/public_announcement.html:17
 #: femlliga/templates/femlliga/public_announcements.html:29
 msgid "necessita"
 msgstr "necessita"
 
-#: femlliga/templates/femlliga/_macros.html:468
+#: femlliga/templates/femlliga/_macros.html:473
 #: femlliga/templates/femlliga/search.html:66
 msgid "de vosaltres"
 msgstr "de vosaltres"
 
-#: femlliga/templates/femlliga/_macros.html:538
+#: femlliga/templates/femlliga/_macros.html:543
 msgid "Contacta"
 msgstr "Contacta"
 
-#: femlliga/templates/femlliga/_macros.html:548
+#: femlliga/templates/femlliga/_macros.html:553
 msgid "S'ha enviat el missatge correctament."
 msgstr "S'ha enviat el missatge correctament."
 
-#: femlliga/templates/femlliga/_macros.html:548
+#: femlliga/templates/femlliga/_macros.html:553
 msgid "Ves a la conversa"
 msgstr "Ves a la conversa"
 
-#: femlliga/templates/femlliga/_macros.html:551
+#: femlliga/templates/femlliga/_macros.html:556
 msgid ""
-"Hi ha hagut un error enviant el missatge. Per favor, torneu a intentar-ho més "
-"endavant, i si el problema persisteix poseu-vos en contacte amb"
+"Hi ha hagut un error enviant el missatge. Per favor, torneu a intentar-ho"
+" més endavant, i si el problema persisteix poseu-vos en contacte amb"
 msgstr ""
-"Hi ha hagut un error enviant el missatge. Per favor, torneu a intentar-ho més "
-"endavant, i si el problema persisteix poseu-vos en contacte amb"
+"Hi ha hagut un error enviant el missatge. Per favor, torneu a intentar-ho"
+" més endavant, i si el problema persisteix poseu-vos en contacte amb"
 
-#: femlliga/templates/femlliga/_macros.html:555
+#: femlliga/templates/femlliga/_macros.html:560
 msgid "Quines opcions vos interessen concretament?"
 msgstr "Quines opcions vos interessen concretament?"
 
-#: femlliga/templates/femlliga/_macros.html:570
+#: femlliga/templates/femlliga/_macros.html:575
 msgid "Escriu ací el missatge que els arribarà"
 msgstr "Escriu ací el missatge que els arribarà"
 
-#: femlliga/templates/femlliga/_macros.html:581
+#: femlliga/templates/femlliga/_macros.html:586
 msgid "Enviant..."
 msgstr "Enviant..."
 
-#: femlliga/templates/femlliga/_macros.html:584
+#: femlliga/templates/femlliga/_macros.html:589
 msgid "Enviant"
 msgstr "Enviant"
 
-#: femlliga/templates/femlliga/_macros.html:589
+#: femlliga/templates/femlliga/_macros.html:594
 msgid "Envia el missatge"
 msgstr "Envia el missatge"
 
-#: femlliga/templates/femlliga/_macros.html:663
+#: femlliga/templates/femlliga/_macros.html:668
 msgid "Cal indicar tant en missatge com les opcions"
 msgstr "Cal indicar tant en missatge com les opcions"
 
-#: femlliga/templates/femlliga/_macros.html:665
+#: femlliga/templates/femlliga/_macros.html:670
 msgid "Cal indicar el missatge"
 msgstr "Cal indicar el missatge"
 
-#: femlliga/templates/femlliga/_macros.html:667
+#: femlliga/templates/femlliga/_macros.html:672
 msgid "Cal indicar les opcions"
 msgstr "Cal indicar les opcions"
 
-#: femlliga/templates/femlliga/_macros.html:720
+#: femlliga/templates/femlliga/_macros.html:725
 msgid "Mostra el filtre"
 msgstr "Mostra el filtre"
 
-#: femlliga/templates/femlliga/_macros.html:721
+#: femlliga/templates/femlliga/_macros.html:726
 msgid "Amaga el filtre"
 msgstr "Amaga el filtre"
 
-#: femlliga/templates/femlliga/_macros.html:728
+#: femlliga/templates/femlliga/_macros.html:733
 msgid "Torna"
 msgstr "Torna"
 
-#: femlliga/templates/femlliga/_macros.html:743
+#: femlliga/templates/femlliga/_macros.html:748
 msgid "Amaga la contrasenya"
 msgstr "Amaga la contrasenya"
 
@@ -1930,16 +1982,21 @@ msgstr "Edita la informació de l'entitat"
 
 #: femlliga/templates/femlliga/add_organization.html:21
 msgid ""
-"Sembla que encara no heu donat d'alta cap entitat. Per favor, empleneu les dades "
-"de sota per crear-la. Podràs modificar i afegir més informació després."
+"Sembla que encara no heu donat d'alta cap entitat. Per favor, empleneu "
+"les dades de sota per crear-la. Podràs modificar i afegir més informació "
+"després."
 msgstr ""
-"Sembla que encara no heu donat d'alta cap entitat. Per favor, empleneu les dades "
-"de sota per crear-la. Podràs modificar i afegir més informació després."
+"Sembla que encara no heu donat d'alta cap entitat. Per favor, empleneu "
+"les dades de sota per crear-la. Podràs modificar i afegir més informació "
+"després."
 
 #: femlliga/templates/femlliga/add_organization.html:27
-msgid "Hi ha errors en el formulari. Per favor, corregeix-los i torna a enviar-lo."
+msgid ""
+"Hi ha errors en el formulari. Per favor, corregeix-los i torna a enviar-"
+"lo."
 msgstr ""
-"Hi ha errors en el formulari. Per favor, corregeix-los i torna a enviar-lo."
+"Hi ha errors en el formulari. Per favor, corregeix-los i torna a enviar-"
+"lo."
 
 #: femlliga/templates/femlliga/add_organization.html:35
 msgid "Nom de l'entitat"
@@ -1981,11 +2038,11 @@ msgstr "Ubicació."
 
 #: femlliga/templates/femlliga/add_organization.html:121
 msgid ""
-"Indica en el mapa la posició aproximada de l'entitat, o escriu-ne l'adreça "
-"aproximada:"
+"Indica en el mapa la posició aproximada de l'entitat, o escriu-ne "
+"l'adreça aproximada:"
 msgstr ""
-"Indica en el mapa la posició aproximada de l'entitat, o escriu-ne l'adreça "
-"aproximada:"
+"Indica en el mapa la posició aproximada de l'entitat, o escriu-ne "
+"l'adreça aproximada:"
 
 #: femlliga/templates/femlliga/add_organization.html:123
 msgid "Nom del carrer, número, codi postal, població, país"
@@ -1997,11 +2054,11 @@ msgstr "Carregant adreces..."
 
 #: femlliga/templates/femlliga/add_organization.html:134
 msgid ""
-"No s'ha trobat cap lloc coincident amb l'adreça indicada. Per favor, indiqueu-ne "
-"una altra o concreteu-la més."
+"No s'ha trobat cap lloc coincident amb l'adreça indicada. Per favor, "
+"indiqueu-ne una altra o concreteu-la més."
 msgstr ""
-"No s'ha trobat cap lloc coincident amb l'adreça indicada. Per favor, indiqueu-ne "
-"una altra o concreteu-la més."
+"No s'ha trobat cap lloc coincident amb l'adreça indicada. Per favor, "
+"indiqueu-ne una altra o concreteu-la més."
 
 #: femlliga/templates/femlliga/add_organization.html:138
 msgid "Selecciona l'adreça:"
@@ -2039,14 +2096,13 @@ msgstr "Missatge rebut el"
 
 #: femlliga/templates/femlliga/agreement.html:43
 msgid ""
-"No es poden enviar més missatges en aquesta conversa perquè l'altra organització "
-"ja no existeix"
+"No es poden enviar més missatges en aquesta conversa perquè l'altra "
+"organització ja no existeix"
 msgstr ""
-"No es poden enviar més missatges en aquesta conversa perquè l'altra organització "
-"ja no existeix"
+"No es poden enviar més missatges en aquesta conversa perquè l'altra "
+"organització ja no existeix"
 
 #: femlliga/templates/femlliga/agreement.html:50
-#: femlliga/templates/femlliga/contact.html:34
 #: femlliga/templates/femlliga/public_announcement.html:57
 msgid "Envia"
 msgstr "Envia"
@@ -2075,19 +2131,21 @@ msgstr "Es va indicar que s'havia realitzat l'intercanvi el %(time)s"
 #: femlliga/templates/femlliga/agreement.html:81
 #, python-format
 msgid ""
-"Es va indicar que <strong>no</strong> s'havia realitzat l'intercanvi el %(time)s"
+"Es va indicar que <strong>no</strong> s'havia realitzat l'intercanvi el "
+"%(time)s"
 msgstr ""
-"Es va indicar que <strong>no</strong> s'havia realitzat l'intercanvi el %(time)s"
+"Es va indicar que <strong>no</strong> s'havia realitzat l'intercanvi el "
+"%(time)s"
 
 #: femlliga/templates/femlliga/agreement.html:84
 msgid ""
-"Ja no es poden enviar més missatges en aquesta conversa. Si voleu realitzar un "
-"intercanvi de nou, podeu sol·licitar-ho a través de les pàgines de «Has lligat?» "
-"o «Descobreix»"
+"Ja no es poden enviar més missatges en aquesta conversa. Si voleu "
+"realitzar un intercanvi de nou, podeu sol·licitar-ho a través de les "
+"pàgines de «Has lligat?» o «Descobreix»"
 msgstr ""
-"Ja no es poden enviar més missatges en aquesta conversa. Si voleu realitzar un "
-"intercanvi de nou, podeu sol·licitar-ho a través de les pàgines de «Has lligat?» "
-"o «Descobreix»"
+"Ja no es poden enviar més missatges en aquesta conversa. Si voleu "
+"realitzar un intercanvi de nou, podeu sol·licitar-ho a través de les "
+"pàgines de «Has lligat?» o «Descobreix»"
 
 #: femlliga/templates/femlliga/agreements.html:11
 msgid "Peticions d'intercanvi enviades i rebudes"
@@ -2257,17 +2315,19 @@ msgstr "Encara no hi ha persones interessades en aquest anunci"
 
 #: femlliga/templates/femlliga/announcement.html:68
 msgid ""
-"Qualsevol persona podrà veure aquest anunci i contactar amb vosaltres en cas que "
-"el publiqueu"
+"Qualsevol persona podrà veure aquest anunci i contactar amb vosaltres en "
+"cas que el publiqueu"
 msgstr ""
-"Qualsevol persona podrà veure aquest anunci i contactar amb vosaltres en cas que "
-"el publiqueu"
+"Qualsevol persona podrà veure aquest anunci i contactar amb vosaltres en "
+"cas que el publiqueu"
 
 #: femlliga/templates/femlliga/announcements.html:13
 msgid ""
-"En aquesta pàgina podeu veure els anuncis que heu creat i que es poden publicar."
+"En aquesta pàgina podeu veure els anuncis que heu creat i que es poden "
+"publicar."
 msgstr ""
-"En aquesta pàgina podeu veure els anuncis que heu creat i que es poden publicar."
+"En aquesta pàgina podeu veure els anuncis que heu creat i que es poden "
+"publicar."
 
 #: femlliga/templates/femlliga/announcements.html:20
 #: femlliga/templates/femlliga/announcements.html:68
@@ -2292,11 +2352,11 @@ msgstr "Encara no heu creat cap anunci"
 
 #: femlliga/templates/femlliga/app.html:14
 msgid ""
-"Encara no heu completat el procés d'alta, o hem afegit opcions noves des de que "
-"ho vau fer. Voleu completar les dades ara?"
+"Encara no heu completat el procés d'alta, o hem afegit opcions noves des "
+"de que ho vau fer. Voleu completar les dades ara?"
 msgstr ""
-"Encara no heu completat el procés d'alta, o hem afegit opcions noves des de que "
-"ho vau fer. Voleu completar les dades ara?"
+"Encara no heu completat el procés d'alta, o hem afegit opcions noves des "
+"de que ho vau fer. Voleu completar les dades ara?"
 
 #: femlliga/templates/femlliga/app.html:19
 msgid "Completa les dades"
@@ -2335,21 +2395,23 @@ msgstr "Benvinguda!"
 
 #: femlliga/templates/femlliga/aux-wizard.html:21
 msgid ""
-"Ens agradaria que ens indiques de quins recursos disposeu i quines necessitats "
-"teniu. Farem servir aquesta informació per saber amb qui podeu col·laborar."
+"Ens agradaria que ens indiques de quins recursos disposeu i quines "
+"necessitats teniu. Farem servir aquesta informació per saber amb qui "
+"podeu col·laborar."
 msgstr ""
-"Ens agradaria que ens indiques de quins recursos disposeu i quines necessitats "
-"teniu. Farem servir aquesta informació per saber amb qui podeu col·laborar."
+"Ens agradaria que ens indiques de quins recursos disposeu i quines "
+"necessitats teniu. Farem servir aquesta informació per saber amb qui "
+"podeu col·laborar."
 
 #: femlliga/templates/femlliga/aux-wizard.html:23
 msgid ""
-"Et farem una sèrie de preguntes sobre els recursos que teniu o necessiteu. No "
-"patisques si tens dubtes sobre el que has de respondre! Podràs modificar totes "
-"les respostes més endavant."
+"Et farem una sèrie de preguntes sobre els recursos que teniu o "
+"necessiteu. No patisques si tens dubtes sobre el que has de respondre! "
+"Podràs modificar totes les respostes més endavant."
 msgstr ""
-"Et farem una sèrie de preguntes sobre els recursos que teniu o necessiteu. No "
-"patisques si tens dubtes sobre el que has de respondre! Podràs modificar totes "
-"les respostes més endavant."
+"Et farem una sèrie de preguntes sobre els recursos que teniu o "
+"necessiteu. No patisques si tens dubtes sobre el que has de respondre! "
+"Podràs modificar totes les respostes més endavant."
 
 #: femlliga/templates/femlliga/aux-wizard.html:25
 msgid "Ja vas per la meitat!"
@@ -2357,11 +2419,11 @@ msgstr "Ja vas per la meitat!"
 
 #: femlliga/templates/femlliga/aux-wizard.html:27
 msgid ""
-"Has acabat d'introduir les vostres necessitats, només et falta introduir els "
-"recursos que podeu oferir a altres."
+"Has acabat d'introduir les vostres necessitats, només et falta introduir "
+"els recursos que podeu oferir a altres."
 msgstr ""
-"Has acabat d'introduir les vostres necessitats, només et falta introduir els "
-"recursos que podeu oferir a altres."
+"Has acabat d'introduir les vostres necessitats, només et falta introduir "
+"els recursos que podeu oferir a altres."
 
 #: femlliga/templates/femlliga/aux-wizard.html:34
 msgid "Ho faré més tard"
@@ -2370,26 +2432,6 @@ msgstr "Ho faré més tard"
 #: femlliga/templates/femlliga/aux-wizard.html:37
 msgid "Endavant!"
 msgstr "Endavant!"
-
-#: femlliga/templates/femlliga/contact.html:9
-msgid "Contacta amb nosaltres"
-msgstr "Contacta amb nosaltres"
-
-#: femlliga/templates/femlliga/contact.html:13
-msgid "Gràcies per enviar el missatge! Et respondrem tan aviat com puguem."
-msgstr "Gràcies per enviar el missatge! Et respondrem tan aviat com puguem."
-
-#: femlliga/templates/femlliga/contact.html:16
-msgid ""
-"Si tens qualsevol pregunta o suggerència, no dubtes a contactar amb nosaltres, "
-"envia'ns un missatge!"
-msgstr ""
-"Si tens qualsevol pregunta o suggerència, no dubtes a contactar amb nosaltres, "
-"envia'ns un missatge!"
-
-#: femlliga/templates/femlliga/contact.html:22
-msgid "El teu correu electrònic. El farem servir per respondre't"
-msgstr "El teu correu electrònic. El farem servir per respondre't"
 
 #: femlliga/templates/femlliga/discard_user_email.html:5
 msgid "Descarta l'adreça de correu electrònic"
@@ -2412,11 +2454,11 @@ msgstr "Portada"
 #: femlliga/templates/femlliga/index.html:13
 #: femlliga/templates/femlliga/index.html:24
 msgid ""
-"Fer lliga: unir-se, fer causa comuna, acordar, amistar-se, anar a l’una, fer "
-"pinya…"
+"Fer lliga: unir-se, fer causa comuna, acordar, amistar-se, anar a l’una, "
+"fer pinya…"
 msgstr ""
-"Fer lliga: unir-se, fer causa comuna, acordar, amistar-se, anar a l’una, fer "
-"pinya…"
+"Fer lliga: unir-se, fer causa comuna, acordar, amistar-se, anar a l’una, "
+"fer pinya…"
 
 #: femlliga/templates/femlliga/index.html:33
 msgid "Entre totes, associacions amb més impacte!"
@@ -2424,15 +2466,15 @@ msgstr "Entre totes, associacions amb més impacte!"
 
 #: femlliga/templates/femlliga/index.html:37
 msgid ""
-"De forma semblant a les famoses aplicacions digitals de cites, us proposem "
-"recollir informació amb la qual filtrar els perfils que més poden interessar a "
-"la teua entitat. Els col·lectius amb més probabilitats de ser compatibles podem "
-"entrar en contacte entre nosaltres."
+"De forma semblant a les famoses aplicacions digitals de cites, us "
+"proposem recollir informació amb la qual filtrar els perfils que més "
+"poden interessar a la teua entitat. Els col·lectius amb més probabilitats"
+" de ser compatibles podem entrar en contacte entre nosaltres."
 msgstr ""
-"De forma semblant a les famoses aplicacions digitals de cites, us proposem "
-"recollir informació amb la qual filtrar els perfils que més poden interessar a "
-"la teua entitat. Els col·lectius amb més probabilitats de ser compatibles podem "
-"entrar en contacte entre nosaltres."
+"De forma semblant a les famoses aplicacions digitals de cites, us "
+"proposem recollir informació amb la qual filtrar els perfils que més "
+"poden interessar a la teua entitat. Els col·lectius amb més probabilitats"
+" de ser compatibles podem entrar en contacte entre nosaltres."
 
 #: femlliga/templates/femlliga/index.html:44
 msgid "Dona Núria"
@@ -2440,12 +2482,12 @@ msgstr "Dona Núria"
 
 #: femlliga/templates/femlliga/index.html:49
 msgid ""
-"Núria i Albert busquen un projector perquè l’associació en què participen "
-"organitza una xerrada i la conferenciant vol projectar una presentació "
+"Núria i Albert busquen un projector perquè l’associació en què participen"
+" organitza una xerrada i la conferenciant vol projectar una presentació "
 "audiovisual."
 msgstr ""
-"Núria i Albert busquen un projector perquè l’associació en què participen "
-"organitza una xerrada i la conferenciant vol projectar una presentació "
+"Núria i Albert busquen un projector perquè l’associació en què participen"
+" organitza una xerrada i la conferenciant vol projectar una presentació "
 "audiovisual."
 
 #: femlliga/templates/femlliga/index.html:53
@@ -2454,11 +2496,13 @@ msgstr "Home Albert"
 
 #: femlliga/templates/femlliga/index.html:61
 msgid ""
-"Decideixen inscriure la seua associació en Fem lliga! Contesten el formulari i "
-"posen en comú les seues peticions com per exemple el projector."
+"Decideixen inscriure la seua associació en Fem lliga! Contesten el "
+"formulari i posen en comú les seues peticions com per exemple el "
+"projector."
 msgstr ""
-"Decideixen inscriure la seua associació en Fem lliga! Contesten el formulari i "
-"posen en comú les seues peticions com per exemple el projector."
+"Decideixen inscriure la seua associació en Fem lliga! Contesten el "
+"formulari i posen en comú les seues peticions com per exemple el "
+"projector."
 
 #: femlliga/templates/femlliga/index.html:66
 msgid "CONNECTAR<br>EL TEIXIT<br>SOCIAL"
@@ -2466,13 +2510,13 @@ msgstr "CONNECTAR<br>EL TEIXIT<br>SOCIAL"
 
 #: femlliga/templates/femlliga/index.html:72
 msgid ""
-"Per la seua banda, Llúcia va donar d’alta el seu col·lectiu ja que fa setmanes "
-"que buscaven espai. A més, la seua assemblea va decidir oferir un projector per "
-"si algú el necessitava."
+"Per la seua banda, Llúcia va donar d’alta el seu col·lectiu ja que fa "
+"setmanes que buscaven espai. A més, la seua assemblea va decidir oferir "
+"un projector per si algú el necessitava."
 msgstr ""
-"Per la seua banda, Llúcia va donar d’alta el seu col·lectiu ja que fa setmanes "
-"que buscaven espai. A més, la seua assemblea va decidir oferir un projector per "
-"si algú el necessitava."
+"Per la seua banda, Llúcia va donar d’alta el seu col·lectiu ja que fa "
+"setmanes que buscaven espai. A més, la seua assemblea va decidir oferir "
+"un projector per si algú el necessitava."
 
 #: femlliga/templates/femlliga/index.html:79
 msgid "Dona Llúcia"
@@ -2480,13 +2524,13 @@ msgstr "Dona Llúcia"
 
 #: femlliga/templates/femlliga/index.html:84
 msgid ""
-"Una vegada Núria ha emplenat el formulari, l’aplicació li ha proposat que "
-"contacte amb l’associació de Llúcia. Ara sols cal que es posen d’acord entre "
-"elles!"
+"Una vegada Núria ha emplenat el formulari, l’aplicació li ha proposat que"
+" contacte amb l’associació de Llúcia. Ara sols cal que es posen d’acord "
+"entre elles!"
 msgstr ""
-"Una vegada Núria ha emplenat el formulari, l’aplicació li ha proposat que "
-"contacte amb l’associació de Llúcia. Ara sols cal que es posen d’acord entre "
-"elles!"
+"Una vegada Núria ha emplenat el formulari, l’aplicació li ha proposat que"
+" contacte amb l’associació de Llúcia. Ara sols cal que es posen d’acord "
+"entre elles!"
 
 #: femlliga/templates/femlliga/index.html:88
 msgid "Dones Llúcia i Núria"
@@ -2510,11 +2554,11 @@ msgstr "Comprova les teues lligues"
 
 #: femlliga/templates/femlliga/index.html:152
 msgid ""
-"Actualment cap entitat ofereix ni necessita el mateix que vosaltres, però si us "
-"inscriviu altres entitats us podran trobar en el futur."
+"Actualment cap entitat ofereix ni necessita el mateix que vosaltres, però"
+" si us inscriviu altres entitats us podran trobar en el futur."
 msgstr ""
-"Actualment cap entitat ofereix ni necessita el mateix que vosaltres, però si us "
-"inscriviu altres entitats us podran trobar en el futur."
+"Actualment cap entitat ofereix ni necessita el mateix que vosaltres, però"
+" si us inscriviu altres entitats us podran trobar en el futur."
 
 #: femlliga/templates/femlliga/index.html:156
 #: femlliga/templates/femlliga/index.html:175
@@ -2534,11 +2578,11 @@ msgstr "Si us inscriviu podreu contactar amb elles i buscar una solució en com�
 #: femlliga/templates/femlliga/index.html:172
 #, python-brace-format
 msgid ""
-"Hi ha <strong>${ matches.offers } entitats que ofereixen el que necessiteu</"
-"strong>."
+"Hi ha <strong>${ matches.offers } entitats que ofereixen el que "
+"necessiteu</strong>."
 msgstr ""
-"Hi ha <strong>${ matches.offers } entitats que ofereixen el que necessiteu</"
-"strong>."
+"Hi ha <strong>${ matches.offers } entitats que ofereixen el que "
+"necessiteu</strong>."
 
 #: femlliga/templates/femlliga/index.html:167
 msgid "Si us inscriviu podreu contactar amb elles i sol·licitar la seua ajuda."
@@ -2559,11 +2603,13 @@ msgstr "Com començar?"
 
 #: femlliga/templates/femlliga/index.html:196
 msgid ""
-"Respon el qüestionari i prompte trobaràs alguna associació amb qui intercanviar "
-"recursos, materials, coneixements, formacions, serveis, habilitats, etc."
+"Respon el qüestionari i prompte trobaràs alguna associació amb qui "
+"intercanviar recursos, materials, coneixements, formacions, serveis, "
+"habilitats, etc."
 msgstr ""
-"Respon el qüestionari i prompte trobaràs alguna associació amb qui intercanviar "
-"recursos, materials, coneixements, formacions, serveis, habilitats, etc."
+"Respon el qüestionari i prompte trobaràs alguna associació amb qui "
+"intercanviar recursos, materials, coneixements, formacions, serveis, "
+"habilitats, etc."
 
 #: femlliga/templates/femlliga/index.html:201
 msgid "Què podeu oferir?"
@@ -2571,11 +2617,11 @@ msgstr "Què podeu oferir?"
 
 #: femlliga/templates/femlliga/index.html:203
 msgid ""
-"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu "
-"voldria compartir."
+"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu"
+" voldria compartir."
 msgstr ""
-"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu "
-"voldria compartir."
+"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu"
+" voldria compartir."
 
 #: femlliga/templates/femlliga/index.html:206
 #: femlliga/templates/femlliga/index.html:218
@@ -2588,23 +2634,23 @@ msgstr "Quines necessitats teniu?"
 
 #: femlliga/templates/femlliga/index.html:215
 msgid ""
-"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu "
-"necessita."
+"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu"
+" necessita."
 msgstr ""
-"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu "
-"necessita."
+"Respon un curt qüestionari sobre aquelles qüestions que el teu col·lectiu"
+" necessita."
 
 #: femlliga/templates/femlliga/index.html:240
 msgid ""
-"A partir de l’experiència acumulada, hem elaborat esta guia metodològica que té "
-"com a objectiu recollir una sèrie de recomanacions útils per a enfortir els "
-"vincles d’un veïnat a través de l’enxarxament de les entitats presents en un "
-"territori concret."
+"A partir de l’experiència acumulada, hem elaborat esta guia metodològica "
+"que té com a objectiu recollir una sèrie de recomanacions útils per a "
+"enfortir els vincles d’un veïnat a través de l’enxarxament de les "
+"entitats presents en un territori concret."
 msgstr ""
-"A partir de l’experiència acumulada, hem elaborat esta guia metodològica que té "
-"com a objectiu recollir una sèrie de recomanacions útils per a enfortir els "
-"vincles d’un veïnat a través de l’enxarxament de les entitats presents en un "
-"territori concret."
+"A partir de l’experiència acumulada, hem elaborat esta guia metodològica "
+"que té com a objectiu recollir una sèrie de recomanacions útils per a "
+"enfortir els vincles d’un veïnat a través de l’enxarxament de les "
+"entitats presents en un territori concret."
 
 #: femlliga/templates/femlliga/index.html:243
 #: femlliga/templates/femlliga/index.html:255
@@ -2614,12 +2660,14 @@ msgstr "Descarrega"
 #: femlliga/templates/femlliga/index.html:252
 msgid ""
 "El segell de Fem lliga! es concedeix a les entitats que formen part del "
-"projecte. És un distintiu que pots penjar al teu local per difondre el projecte "
-"i mostrar el teu compromís amb el foment d'un teixit social fort."
+"projecte. És un distintiu que pots penjar al teu local per difondre el "
+"projecte i mostrar el teu compromís amb el foment d'un teixit social "
+"fort."
 msgstr ""
 "El segell de Fem lliga! es concedeix a les entitats que formen part del "
-"projecte. És un distintiu que pots penjar al teu local per difondre el projecte "
-"i mostrar el teu compromís amb el foment d'un teixit social fort."
+"projecte. És un distintiu que pots penjar al teu local per difondre el "
+"projecte i mostrar el teu compromís amb el foment d'un teixit social "
+"fort."
 
 #: femlliga/templates/femlliga/index.html:263
 msgid "Per a què?"
@@ -2627,29 +2675,29 @@ msgstr "Per a què?"
 
 #: femlliga/templates/femlliga/index.html:266
 msgid ""
-"Sovint a les nostres organitzacions ens costa trobar solucions als problemes i "
-"cobrir les necessitats que ens sorgeixen. Disposem d'escassos recursos i molt "
-"poc temps. Aquesta ferramenta ens facilita el treball en xarxa amb altres "
-"entitats per resoldre aquests problemes i incrementar el nostre impacte i la "
-"nostra projecció."
+"Sovint a les nostres organitzacions ens costa trobar solucions als "
+"problemes i cobrir les necessitats que ens sorgeixen. Disposem d'escassos"
+" recursos i molt poc temps. Aquesta ferramenta ens facilita el treball en"
+" xarxa amb altres entitats per resoldre aquests problemes i incrementar "
+"el nostre impacte i la nostra projecció."
 msgstr ""
-"Sovint a les nostres organitzacions ens costa trobar solucions als problemes i "
-"cobrir les necessitats que ens sorgeixen. Disposem d'escassos recursos i molt "
-"poc temps. Aquesta ferramenta ens facilita el treball en xarxa amb altres "
-"entitats per resoldre aquests problemes i incrementar el nostre impacte i la "
-"nostra projecció."
+"Sovint a les nostres organitzacions ens costa trobar solucions als "
+"problemes i cobrir les necessitats que ens sorgeixen. Disposem d'escassos"
+" recursos i molt poc temps. Aquesta ferramenta ens facilita el treball en"
+" xarxa amb altres entitats per resoldre aquests problemes i incrementar "
+"el nostre impacte i la nostra projecció."
 
 #: femlliga/templates/femlliga/index.html:283
 msgid ""
-"és una xarxa on les organitzacions <strong>intercanviem</strong> recursos, "
-"habilitats, serveis o coneixements. Es tracta d’una ferramenta que <strong>posa "
-"en contacte</strong> les organitzacions segons les nostres necessitats i el que "
-"podem oferir."
+"és una xarxa on les organitzacions <strong>intercanviem</strong> "
+"recursos, habilitats, serveis o coneixements. Es tracta d’una ferramenta "
+"que <strong>posa en contacte</strong> les organitzacions segons les "
+"nostres necessitats i el que podem oferir."
 msgstr ""
-"és una xarxa on les organitzacions <strong>intercanviem</strong> recursos, "
-"habilitats, serveis o coneixements. Es tracta d’una ferramenta que <strong>posa "
-"en contacte</strong> les organitzacions segons les nostres necessitats i el que "
-"podem oferir."
+"és una xarxa on les organitzacions <strong>intercanviem</strong> "
+"recursos, habilitats, serveis o coneixements. Es tracta d’una ferramenta "
+"que <strong>posa en contacte</strong> les organitzacions segons les "
+"nostres necessitats i el que podem oferir."
 
 #: femlliga/templates/femlliga/index.html:308
 msgid "És necessari contractar una assegurança per a les nostres activitats?"
@@ -2657,9 +2705,11 @@ msgstr "És necessari contractar una assegurança per a les nostres activitats?"
 
 #: femlliga/templates/femlliga/index.html:308
 msgid ""
-"En Fem lliga! pots trobar entitats que poden resoldre els vostres dubtes legals."
+"En Fem lliga! pots trobar entitats que poden resoldre els vostres dubtes "
+"legals."
 msgstr ""
-"En Fem lliga! pots trobar entitats que poden resoldre els vostres dubtes legals."
+"En Fem lliga! pots trobar entitats que poden resoldre els vostres dubtes "
+"legals."
 
 #: femlliga/templates/femlliga/index.html:310
 msgid "Equip de so, megafonia... tenim un acte i ens vindria genial"
@@ -2667,9 +2717,11 @@ msgstr "Equip de so, megafonia... tenim un acte i ens vindria genial"
 
 #: femlliga/templates/femlliga/index.html:310
 msgid ""
-"Vos sorprendrà la quantitat de col·lectius de Fem lliga! que vos poden ajudar!"
+"Vos sorprendrà la quantitat de col·lectius de Fem lliga! que vos poden "
+"ajudar!"
 msgstr ""
-"Vos sorprendrà la quantitat de col·lectius de Fem lliga! que vos poden ajudar!"
+"Vos sorprendrà la quantitat de col·lectius de Fem lliga! que vos poden "
+"ajudar!"
 
 #: femlliga/templates/femlliga/index.html:312
 msgid "Tenim assemblea i no disposem d'un espai"
@@ -2677,11 +2729,11 @@ msgstr "Tenim assemblea i no disposem d'un espai"
 
 #: femlliga/templates/femlliga/index.html:312
 msgid ""
-"Amb aquesta xarxa social podeu contactar amb altres associacions que estan "
-"disposades a compartir la seua seu."
+"Amb aquesta xarxa social podeu contactar amb altres associacions que "
+"estan disposades a compartir la seua seu."
 msgstr ""
-"Amb aquesta xarxa social podeu contactar amb altres associacions que estan "
-"disposades a compartir la seua seu."
+"Amb aquesta xarxa social podeu contactar amb altres associacions que "
+"estan disposades a compartir la seua seu."
 
 #: femlliga/templates/femlliga/index.html:314
 msgid "Subvencions, projectes, estatuts... Els papers ens ofeguen!"
@@ -2689,11 +2741,11 @@ msgstr "Subvencions, projectes, estatuts... Els papers ens ofeguen!"
 
 #: femlliga/templates/femlliga/index.html:314
 msgid ""
-"Formació, redacció de projectes... Hi ha molts col·lectius que segur que vos "
-"volen donar suport."
+"Formació, redacció de projectes... Hi ha molts col·lectius que segur que "
+"vos volen donar suport."
 msgstr ""
-"Formació, redacció de projectes... Hi ha molts col·lectius que segur que vos "
-"volen donar suport."
+"Formació, redacció de projectes... Hi ha molts col·lectius que segur que "
+"vos volen donar suport."
 
 #: femlliga/templates/femlliga/index.html:316
 msgid "Volem formar-nos més, però no trobem qui ens acompanye"
@@ -2701,11 +2753,13 @@ msgstr "Volem formar-nos més, però no trobem qui ens acompanye"
 
 #: femlliga/templates/femlliga/index.html:316
 msgid ""
-"Ús de les xarxes socials, millora del funcionament intern... Moltes entitats fan "
-"formació dels seus temes i volen compartir el seu coneixement."
+"Ús de les xarxes socials, millora del funcionament intern... Moltes "
+"entitats fan formació dels seus temes i volen compartir el seu "
+"coneixement."
 msgstr ""
-"Ús de les xarxes socials, millora del funcionament intern... Moltes entitats fan "
-"formació dels seus temes i volen compartir el seu coneixement."
+"Ús de les xarxes socials, millora del funcionament intern... Moltes "
+"entitats fan formació dels seus temes i volen compartir el seu "
+"coneixement."
 
 #: femlliga/templates/femlliga/lockout.html:3
 msgid "Massa intents d'inici de sessió"
@@ -2717,11 +2771,11 @@ msgstr "S'ha superat el nombre d'intents d'inici de sessió"
 
 #: femlliga/templates/femlliga/lockout.html:6
 msgid ""
-"L'aplicació bloqueja els intents d'inici de sessió erronis per seguretat. Pots "
-"tornar a intentar entrar d'ací a una hora."
+"L'aplicació bloqueja els intents d'inici de sessió erronis per seguretat."
+" Pots tornar a intentar entrar d'ací a una hora."
 msgstr ""
-"L'aplicació bloqueja els intents d'inici de sessió erronis per seguretat. Pots "
-"tornar a intentar entrar d'ací a una hora."
+"L'aplicació bloqueja els intents d'inici de sessió erronis per seguretat."
+" Pots tornar a intentar entrar d'ací a una hora."
 
 #: femlliga/templates/femlliga/maps.html:7
 msgid "Mapes compartits"
@@ -2758,7 +2812,7 @@ msgstr "Selecciona els mapes que vols mostrar"
 msgid "%(num)s punts"
 msgstr "%(num)s punts"
 
-#: femlliga/templates/femlliga/maps.html:90
+#: femlliga/templates/femlliga/maps.html:88
 msgid "Enllaç al mapa original"
 msgstr "Enllaç al mapa original"
 
@@ -2787,22 +2841,22 @@ msgstr "Sembla que no hi ha sort..."
 
 #: femlliga/templates/femlliga/matches.html:83
 msgid ""
-"No hem trobat lligues per les vostres necessitats dins de la distància que teniu "
-"marcada en preferències."
+"No hem trobat lligues per les vostres necessitats dins de la distància "
+"que teniu marcada en preferències."
 msgstr ""
-"No hem trobat lligues per les vostres necessitats dins de la distància que teniu "
-"marcada en preferències."
+"No hem trobat lligues per les vostres necessitats dins de la distància "
+"que teniu marcada en preferències."
 
 #: femlliga/templates/femlliga/matches.html:84
 #: femlliga/templates/femlliga/search.html:115
 msgid ""
-"No cal patir! Amb el temps s'incorporaran noves entitats que probablement "
-"compartisquen les mateixes necessitats que vosaltres. Podeu tornar a comprovar-"
-"ho en uns dies."
+"No cal patir! Amb el temps s'incorporaran noves entitats que probablement"
+" compartisquen les mateixes necessitats que vosaltres. Podeu tornar a "
+"comprovar-ho en uns dies."
 msgstr ""
-"No cal patir! Amb el temps s'incorporaran noves entitats que probablement "
-"compartisquen les mateixes necessitats que vosaltres. Podeu tornar a comprovar-"
-"ho en uns dies."
+"No cal patir! Amb el temps s'incorporaran noves entitats que probablement"
+" compartisquen les mateixes necessitats que vosaltres. Podeu tornar a "
+"comprovar-ho en uns dies."
 
 #: femlliga/templates/femlliga/matches.html:96
 msgid "Acaba"
@@ -2814,13 +2868,13 @@ msgstr "Has acabat el procés d'alta!"
 
 #: femlliga/templates/femlliga/matches.html:101
 msgid ""
-"Has acabat d'introduir la informació de la teua organització. A partir d'ara "
-"podeu buscar i contactar amb altres organitzacions, i altres organitzacions "
-"també poden entrar en contacte amb vosaltres."
+"Has acabat d'introduir la informació de la teua organització. A partir "
+"d'ara podeu buscar i contactar amb altres organitzacions, i altres "
+"organitzacions també poden entrar en contacte amb vosaltres."
 msgstr ""
-"Has acabat d'introduir la informació de la teua organització. A partir d'ara "
-"podeu buscar i contactar amb altres organitzacions, i altres organitzacions "
-"també poden entrar en contacte amb vosaltres."
+"Has acabat d'introduir la informació de la teua organització. A partir "
+"d'ara podeu buscar i contactar amb altres organitzacions, i altres "
+"organitzacions també poden entrar en contacte amb vosaltres."
 
 #: femlliga/templates/femlliga/matches.html:104
 msgid "Això és tot!"
@@ -2868,11 +2922,11 @@ msgstr "Informa immediatament de les peticions d'intercanvi rebudes"
 
 #: femlliga/templates/femlliga/preferences.html:65
 msgid ""
-"Si us envien una petició d'intercanvi, us enviarem un correu perquè la pugueu "
-"revisar de seguida"
+"Si us envien una petició d'intercanvi, us enviarem un correu perquè la "
+"pugueu revisar de seguida"
 msgstr ""
-"Si us envien una petició d'intercanvi, us enviarem un correu perquè la pugueu "
-"revisar de seguida"
+"Si us envien una petició d'intercanvi, us enviarem un correu perquè la "
+"pugueu revisar de seguida"
 
 #: femlliga/templates/femlliga/preferences.html:66
 msgid "Informa immediatament de persones interessades pels anuncis publicats"
@@ -2880,11 +2934,11 @@ msgstr "Informa immediatament de persones interessades pels anuncis publicats"
 
 #: femlliga/templates/femlliga/preferences.html:66
 msgid ""
-"Si una persona externa us envia un missatge en referència a un anunci, us "
-"enviarem un correu perquè el pugueu revisar de seguida"
+"Si una persona externa us envia un missatge en referència a un anunci, us"
+" enviarem un correu perquè el pugueu revisar de seguida"
 msgstr ""
-"Si una persona externa us envia un missatge en referència a un anunci, us "
-"enviarem un correu perquè el pugueu revisar de seguida"
+"Si una persona externa us envia un missatge en referència a un anunci, us"
+" enviarem un correu perquè el pugueu revisar de seguida"
 
 #: femlliga/templates/femlliga/preferences.html:70
 msgid "Notificacions periòdiques"
@@ -2896,27 +2950,27 @@ msgstr "Freqüència de les notificacions"
 
 #: femlliga/templates/femlliga/preferences.html:72
 msgid ""
-"Us enviarem un únic correu amb els continguts seleccionats a continuació, i "
-"només si hi ha informació a comunicar"
+"Us enviarem un únic correu amb els continguts seleccionats a continuació,"
+" i només si hi ha informació a comunicar"
 msgstr ""
-"Us enviarem un únic correu amb els continguts seleccionats a continuació, i "
-"només si hi ha informació a comunicar"
+"Us enviarem un únic correu amb els continguts seleccionats a continuació,"
+" i només si hi ha informació a comunicar"
 
 #: femlliga/templates/femlliga/preferences.html:74
 msgid ""
-"Informa de peticions d'intercanvi que us han fet i que encara tenen la conversa "
-"oberta. La notificació es repeteix fins que es tanca la conversa"
+"Informa de peticions d'intercanvi que us han fet i que encara tenen la "
+"conversa oberta. La notificació es repeteix fins que es tanca la conversa"
 msgstr ""
-"Informa de peticions d'intercanvi que us han fet i que encara tenen la conversa "
-"oberta. La notificació es repeteix fins que es tanca la conversa"
+"Informa de peticions d'intercanvi que us han fet i que encara tenen la "
+"conversa oberta. La notificació es repeteix fins que es tanca la conversa"
 
 #: femlliga/templates/femlliga/preferences.html:75
 msgid ""
-"Informa semestralment de recursos que podeu intercanviar i organitzacions "
-"properes amb les que podeu contactar segons els vostres interessos"
+"Informa semestralment de recursos que podeu intercanviar i organitzacions"
+" properes amb les que podeu contactar segons els vostres interessos"
 msgstr ""
-"Informa semestralment de recursos que podeu intercanviar i organitzacions "
-"properes amb les que podeu contactar segons els vostres interessos"
+"Informa semestralment de recursos que podeu intercanviar i organitzacions"
+" properes amb les que podeu contactar segons els vostres interessos"
 
 #: femlliga/templates/femlliga/preferences.html:76
 msgid "Nous recursos a la plataforma"
@@ -2924,11 +2978,11 @@ msgstr "Nous recursos a la plataforma"
 
 #: femlliga/templates/femlliga/preferences.html:76
 msgid ""
-"Informa semestralment de recursos afegits recentment que no consten encara als "
-"vostres interessos"
+"Informa semestralment de recursos afegits recentment que no consten "
+"encara als vostres interessos"
 msgstr ""
-"Informa semestralment de recursos afegits recentment que no consten encara als "
-"vostres interessos"
+"Informa semestralment de recursos afegits recentment que no consten "
+"encara als vostres interessos"
 
 #: femlliga/templates/femlliga/preferences.html:80
 msgid "Segur que vols esborrar el compte? L'acció no es pot desfer"
@@ -2945,11 +2999,11 @@ msgstr "Esborra el compte"
 
 #: femlliga/templates/femlliga/preferences.html:90
 msgid ""
-"Aquesta acció esborrarà l'organització i l'usuari amb què has iniciat sessió. "
-"L'acció no es pot desfer"
+"Aquesta acció esborrarà l'organització i l'usuari amb què has iniciat "
+"sessió. L'acció no es pot desfer"
 msgstr ""
-"Aquesta acció esborrarà l'organització i l'usuari amb què has iniciat sessió. "
-"L'acció no es pot desfer"
+"Aquesta acció esborrarà l'organització i l'usuari amb què has iniciat "
+"sessió. L'acció no es pot desfer"
 
 #: femlliga/templates/femlliga/public_announcement.html:15
 msgid "Entitat sol·licitant:"
@@ -2971,11 +3025,11 @@ msgstr "Nom i cognoms"
 
 #: femlliga/templates/femlliga/public_announcement.html:37
 msgid ""
-"El teu correu electrònic. T'enviarem una còpia del missatge, i l'organització el "
-"farà servir per posar-se en contacte amb tu."
+"El teu correu electrònic. T'enviarem una còpia del missatge, i "
+"l'organització el farà servir per posar-se en contacte amb tu."
 msgstr ""
-"El teu correu electrònic. T'enviarem una còpia del missatge, i l'organització el "
-"farà servir per posar-se en contacte amb tu."
+"El teu correu electrònic. T'enviarem una còpia del missatge, i "
+"l'organització el farà servir per posar-se en contacte amb tu."
 
 #: femlliga/templates/femlliga/public_announcement.html:41
 msgid "Missatge per a l'organització"
@@ -3110,11 +3164,11 @@ msgstr "Recursos que fan lliga"
 
 #: femlliga/templates/femlliga/search.html:114
 msgid ""
-"No hem trobat altres organitzacions dins de la distància que teniu marcada en "
-"preferències."
+"No hem trobat altres organitzacions dins de la distància que teniu "
+"marcada en preferències."
 msgstr ""
-"No hem trobat altres organitzacions dins de la distància que teniu marcada en "
-"preferències."
+"No hem trobat altres organitzacions dins de la distància que teniu "
+"marcada en preferències."
 
 #: femlliga/templates/socialaccount/authentication_error.html:5
 #: femlliga/templates/socialaccount/authentication_error.html:9
@@ -3123,11 +3177,11 @@ msgstr "Error autenticant-se amb un compte extern"
 
 #: femlliga/templates/socialaccount/authentication_error.html:11
 msgid ""
-"Hi ha hagut un error mentre intentaves autenticar-te a través del teu compte "
-"extern."
+"Hi ha hagut un error mentre intentaves autenticar-te a través del teu "
+"compte extern."
 msgstr ""
-"Hi ha hagut un error mentre intentaves autenticar-te a través del teu compte "
-"extern."
+"Hi ha hagut un error mentre intentaves autenticar-te a través del teu "
+"compte extern."
 
 #: femlliga/templates/socialaccount/login.html:8
 #, python-format
@@ -3147,9 +3201,11 @@ msgstr "Inicia sessió via %(provider)s"
 #: femlliga/templates/socialaccount/login.html:14
 #, python-format
 msgid ""
-"Esteu a punt d'iniciar sessió utilitzant un compte extern des de %(provider)s."
+"Esteu a punt d'iniciar sessió utilitzant un compte extern des de "
+"%(provider)s."
 msgstr ""
-"Esteu a punt d'iniciar sessió utilitzant un compte extern des de %(provider)s."
+"Esteu a punt d'iniciar sessió utilitzant un compte extern des de "
+"%(provider)s."
 
 #: femlliga/templates/socialaccount/login.html:19
 msgid "Continua"
@@ -3163,13 +3219,13 @@ msgstr "S'ha cancel·lat l'inici de sessió"
 #: femlliga/templates/socialaccount/login_cancelled.html:12
 #, python-format
 msgid ""
-"Has decidit cancel·lar l'inici de sessió en aquest lloc web fent servir un dels "
-"vostres comptes existents. Si ha sigut per error, per favor ves a la pàgina <a "
-"href='%(url)s'>d'inici de sessió</a>."
+"Has decidit cancel·lar l'inici de sessió en aquest lloc web fent servir "
+"un dels vostres comptes existents. Si ha sigut per error, per favor ves a"
+" la pàgina <a href='%(url)s'>d'inici de sessió</a>."
 msgstr ""
-"Has decidit cancel·lar l'inici de sessió en aquest lloc web fent servir un dels "
-"vostres comptes existents. Si ha sigut per error, per favor ves a la pàgina <a "
-"href='%(url)s'>d'inici de sessió</a>."
+"Has decidit cancel·lar l'inici de sessió en aquest lloc web fent servir "
+"un dels vostres comptes existents. Si ha sigut per error, per favor ves a"
+" la pàgina <a href='%(url)s'>d'inici de sessió</a>."
 
 #: femlliga/templates/socialaccount/signup.html:7
 msgid "El correu electrònic ja s'ha fet servir"
@@ -3178,13 +3234,15 @@ msgstr "El correu electrònic ja s'ha fet servir"
 #: femlliga/templates/socialaccount/signup.html:9
 #, python-format
 msgid ""
-"Sembla que el correu electrònic de %(name)s amb el que us esteu intentant "
-"identificar ja es va fer servir per registrar-se en aquesta web. Si us plau, "
-"inicieu la sessió fent servir el correu electrònic i la contrasenya:"
+"Sembla que el correu electrònic de %(name)s amb el que us esteu intentant"
+" identificar ja es va fer servir per registrar-se en aquesta web. Si us "
+"plau, inicieu la sessió fent servir el correu electrònic i la "
+"contrasenya:"
 msgstr ""
-"Sembla que el correu electrònic de %(name)s amb el que us esteu intentant "
-"identificar ja es va fer servir per registrar-se en aquesta web. Si us plau, "
-"inicieu la sessió fent servir el correu electrònic i la contrasenya:"
+"Sembla que el correu electrònic de %(name)s amb el que us esteu intentant"
+" identificar ja es va fer servir per registrar-se en aquesta web. Si us "
+"plau, inicieu la sessió fent servir el correu electrònic i la "
+"contrasenya:"
 
 #~ msgid "Esteu buscant un local on poder desenvolupar la vostra activitat?"
 #~ msgstr "Esteu buscant un local on poder desenvolupar la vostra activitat?"
@@ -3199,11 +3257,15 @@ msgstr ""
 #~ msgstr "Necessiteu alguna d'aquestes coses?"
 
 #~ msgid ""
-#~ "Podeu indicar qualsevol altra necessitat que tingueu. Tindrem en compte les "
-#~ "vostres suggerències per incloure-les a l'aplicació."
+#~ "Podeu indicar qualsevol altra necessitat "
+#~ "que tingueu. Tindrem en compte les "
+#~ "vostres suggerències per incloure-les a"
+#~ " l'aplicació."
 #~ msgstr ""
-#~ "Podeu indicar qualsevol altra necessitat que tingueu. Tindrem en compte les "
-#~ "vostres suggerències per incloure-les a l'aplicació."
+#~ "Podeu indicar qualsevol altra necessitat "
+#~ "que tingueu. Tindrem en compte les "
+#~ "vostres suggerències per incloure-les a"
+#~ " l'aplicació."
 
 #~ msgid "No n'estem buscant"
 #~ msgstr "No n'estem buscant"
@@ -3233,11 +3295,13 @@ msgstr ""
 #~ msgstr "Teniu un local que estigueu disposats a compartir amb altres entitats?"
 
 #~ msgid ""
-#~ "Oferiu algun d'aquests serveis per a altres entitats, o podeu recomanar-ne "
-#~ "proveïdors?"
+#~ "Oferiu algun d'aquests serveis per a "
+#~ "altres entitats, o podeu recomanar-ne"
+#~ " proveïdors?"
 #~ msgstr ""
-#~ "Oferiu algun d'aquests serveis per a altres entitats, o podeu recomanar-ne "
-#~ "proveïdors?"
+#~ "Oferiu algun d'aquests serveis per a "
+#~ "altres entitats, o podeu recomanar-ne"
+#~ " proveïdors?"
 
 #~ msgid "Oferiu formació en algun d'aquests temes?"
 #~ msgstr "Oferiu formació en algun d'aquests temes?"
@@ -3246,11 +3310,15 @@ msgstr ""
 #~ msgstr "Teniu alguna d'aquestes coses que pugueu compartir?"
 
 #~ msgid ""
-#~ "Podeu indicar qualsevol altre servei o material que oferiu. Tindrem en compte "
-#~ "les vostres suggerències per incloure-les a l'aplicació."
+#~ "Podeu indicar qualsevol altre servei o"
+#~ " material que oferiu. Tindrem en "
+#~ "compte les vostres suggerències per "
+#~ "incloure-les a l'aplicació."
 #~ msgstr ""
-#~ "Podeu indicar qualsevol altre servei o material que oferiu. Tindrem en compte "
-#~ "les vostres suggerències per incloure-les a l'aplicació."
+#~ "Podeu indicar qualsevol altre servei o"
+#~ " material que oferiu. Tindrem en "
+#~ "compte les vostres suggerències per "
+#~ "incloure-les a l'aplicació."
 
 #~ msgid "No en tenim"
 #~ msgstr "No en tenim"
@@ -3283,11 +3351,13 @@ msgstr ""
 #~ msgstr "Sí que oferim altres coses"
 
 #~ msgid ""
-#~ "Cal indicar una opció com a mínim, o indicar en comentaris altres opcions que "
-#~ "us interessarien"
+#~ "Cal indicar una opció com a mínim,"
+#~ " o indicar en comentaris altres "
+#~ "opcions que us interessarien"
 #~ msgstr ""
-#~ "Cal indicar una opció com a mínim, o indicar en comentaris altres opcions que "
-#~ "us interessarien"
+#~ "Cal indicar una opció com a mínim,"
+#~ " o indicar en comentaris altres "
+#~ "opcions que us interessarien"
 
 #~ msgid "Es demana remuneració a canvi"
 #~ msgstr "Es demana remuneració a canvi"
@@ -3296,53 +3366,83 @@ msgstr ""
 #~ msgstr "En cas que si, per favor indiqueu quins dels següents apliquen:"
 
 #~ msgid ""
-#~ "Marca aquest camp si demaneu alguna retribució a canvi del producte o servei"
+#~ "Marca aquest camp si demaneu alguna "
+#~ "retribució a canvi del producte o "
+#~ "servei"
 #~ msgstr ""
-#~ "Marca aquest camp si demaneu alguna retribució a canvi del producte o servei"
+#~ "Marca aquest camp si demaneu alguna "
+#~ "retribució a canvi del producte o "
+#~ "servei"
 
 #~ msgid "Comentaris, observacions, o altres opcions que us interessarien:"
 #~ msgstr "Comentaris, observacions, o altres opcions que us interessarien:"
 
 #~ msgid ""
-#~ "%(name)s ha fet lliga, descobreix amb qui! Saps què et pot oferir Fem lliga?"
+#~ "%(name)s ha fet lliga, descobreix amb"
+#~ " qui! Saps què et pot oferir "
+#~ "Fem lliga?"
 #~ msgstr ""
-#~ "%(name)s ha fet lliga, descobreix amb qui! Saps què et pot oferir Fem lliga?"
+#~ "%(name)s ha fet lliga, descobreix amb"
+#~ " qui! Saps què et pot oferir "
+#~ "Fem lliga?"
 
 #~ msgid ""
-#~ "Us enviem aquest missatge des de %(name)s ja que teniu peticions pendents de "
-#~ "respondre a la nostra plataforma. Alguna organització s'ha posat en contacte "
-#~ "amb vosaltres per fer-vos una sol·licitud i està esperant a que li responeu. "
-#~ "Només cal que entreu a l'aplicació, al menú de Peticions rebudes, i indiqueu "
-#~ "si voleu iniciar la comunicació o no."
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que teniu peticions pendents"
+#~ " de respondre a la nostra plataforma."
+#~ " Alguna organització s'ha posat en "
+#~ "contacte amb vosaltres per fer-vos "
+#~ "una sol·licitud i està esperant a "
+#~ "que li responeu. Només cal que "
+#~ "entreu a l'aplicació, al menú de "
+#~ "Peticions rebudes, i indiqueu si voleu"
+#~ " iniciar la comunicació o no."
 #~ msgstr ""
-#~ "Us enviem aquest missatge des de %(name)s ja que teniu peticions pendents de "
-#~ "respondre a la nostra plataforma. Alguna organització s'ha posat en contacte "
-#~ "amb vosaltres per fer-vos una sol·licitud i està esperant a que li responeu. "
-#~ "Només cal que entreu a l'aplicació, al menú de Peticions rebudes, i indiqueu "
-#~ "si voleu iniciar la comunicació o no."
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que teniu peticions pendents"
+#~ " de respondre a la nostra plataforma."
+#~ " Alguna organització s'ha posat en "
+#~ "contacte amb vosaltres per fer-vos "
+#~ "una sol·licitud i està esperant a "
+#~ "que li responeu. Només cal que "
+#~ "entreu a l'aplicació, al menú de "
+#~ "Peticions rebudes, i indiqueu si voleu"
+#~ " iniciar la comunicació o no."
 
 #~ msgid ""
-#~ "Tant si arribeu a un acord com si no, us agraïm si ho indiqueu a l'aplicació. "
-#~ "També us agrairem si ens feu arribar qualsevol suggerència sobre com podríem "
-#~ "millorar la plataforma."
+#~ "Tant si arribeu a un acord com "
+#~ "si no, us agraïm si ho indiqueu"
+#~ " a l'aplicació. També us agrairem si"
+#~ " ens feu arribar qualsevol suggerència "
+#~ "sobre com podríem millorar la "
+#~ "plataforma."
 #~ msgstr ""
-#~ "Tant si arribeu a un acord com si no, us agraïm si ho indiqueu a l'aplicació. "
-#~ "També us agrairem si ens feu arribar qualsevol suggerència sobre com podríem "
-#~ "millorar la plataforma."
+#~ "Tant si arribeu a un acord com "
+#~ "si no, us agraïm si ho indiqueu"
+#~ " a l'aplicació. També us agrairem si"
+#~ " ens feu arribar qualsevol suggerència "
+#~ "sobre com podríem millorar la "
+#~ "plataforma."
 
 #~ msgid ""
-#~ "Configura cada quant de temps vols rebre notificacions. Només te n'enviarem "
-#~ "en cas que tingues peticions pendents de respondre."
+#~ "Configura cada quant de temps vols "
+#~ "rebre notificacions. Només te n'enviarem "
+#~ "en cas que tingues peticions pendents"
+#~ " de respondre."
 #~ msgstr ""
-#~ "Configura cada quant de temps vols rebre notificacions. Només te n'enviarem "
-#~ "en cas que tingues peticions pendents de respondre."
+#~ "Configura cada quant de temps vols "
+#~ "rebre notificacions. Només te n'enviarem "
+#~ "en cas que tingues peticions pendents"
+#~ " de respondre."
 
 #~ msgid ""
-#~ "Marca aquest camp si vols iniciar conversa per correu automàticament per a "
-#~ "totes les peticions de comunicació"
+#~ "Marca aquest camp si vols iniciar "
+#~ "conversa per correu automàticament per a"
+#~ " totes les peticions de comunicació"
 #~ msgstr ""
-#~ "Marca aquest camp si vols iniciar conversa per correu automàticament per a "
-#~ "totes les peticions de comunicació"
+#~ "Marca aquest camp si vols iniciar "
+#~ "conversa per correu automàticament per a"
+#~ " totes les peticions de comunicació"
 
 #~ msgid "Peticions pendents de respondre"
 #~ msgstr "Peticions pendents de respondre"
@@ -3351,50 +3451,76 @@ msgstr ""
 #~ msgstr "Peticions pendents d'acord"
 
 #~ msgid ""
-#~ "Teniu algunes necessitats que podrieu cobrir col·laborant amb altres entitats "
-#~ "de la plataforma. Només cal que entreu a l'aplicació, al menú de «Has "
-#~ "lligat», i enviar un missatge a l'entitat que preferiu."
+#~ "Teniu algunes necessitats que podrieu "
+#~ "cobrir col·laborant amb altres entitats "
+#~ "de la plataforma. Només cal que "
+#~ "entreu a l'aplicació, al menú de "
+#~ "«Has lligat», i enviar un missatge "
+#~ "a l'entitat que preferiu."
 #~ msgstr ""
-#~ "Teniu algunes necessitats que podrieu cobrir col·laborant amb altres entitats "
-#~ "de la plataforma. Només cal que entreu a l'aplicació, al menú de «Has "
-#~ "lligat», i enviar un missatge a l'entitat que preferiu."
+#~ "Teniu algunes necessitats que podrieu "
+#~ "cobrir col·laborant amb altres entitats "
+#~ "de la plataforma. Només cal que "
+#~ "entreu a l'aplicació, al menú de "
+#~ "«Has lligat», i enviar un missatge "
+#~ "a l'entitat que preferiu."
 
 #~ msgid ""
-#~ "%(name)s està en constant evolució. Els darrers mesos hem afegit noves "
-#~ "opcions de recursos i etiquetes, i més organitzacions s'han donat d'alta o "
-#~ "han actualitzat els recursos que ofereixen. Us enviem un recull de les "
-#~ "novetats, que potser us poden interessar ara encara que en el seu moment no "
-#~ "estigueren disponibles o no les seleccionareu. Son les següents:"
+#~ "%(name)s està en constant evolució. Els"
+#~ " darrers mesos hem afegit noves "
+#~ "opcions de recursos i etiquetes, i "
+#~ "més organitzacions s'han donat d'alta o"
+#~ " han actualitzat els recursos que "
+#~ "ofereixen. Us enviem un recull de "
+#~ "les novetats, que potser us poden "
+#~ "interessar ara encara que en el "
+#~ "seu moment no estigueren disponibles o"
+#~ " no les seleccionareu. Son les "
+#~ "següents:"
 #~ msgstr ""
-#~ "%(name)s està en constant evolució. Els darrers mesos hem afegit noves "
-#~ "opcions de recursos i etiquetes, i més organitzacions s'han donat d'alta o "
-#~ "han actualitzat els recursos que ofereixen. Us enviem un recull de les "
-#~ "novetats, que potser us poden interessar ara encara que en el seu moment no "
-#~ "estigueren disponibles o no les seleccionareu. Son les següents:"
+#~ "%(name)s està en constant evolució. Els"
+#~ " darrers mesos hem afegit noves "
+#~ "opcions de recursos i etiquetes, i "
+#~ "més organitzacions s'han donat d'alta o"
+#~ " han actualitzat els recursos que "
+#~ "ofereixen. Us enviem un recull de "
+#~ "les novetats, que potser us poden "
+#~ "interessar ara encara que en el "
+#~ "seu moment no estigueren disponibles o"
+#~ " no les seleccionareu. Son les "
+#~ "següents:"
 
 #~ msgid "Cal indicar la posició o l'adreça"
 #~ msgstr "Cal indicar la posició o l'adreça"
 
 #~ msgid ""
-#~ "heu indicat que <strong>necessiteu %(name)s, i hi ha %(count)s entitats que "
-#~ "ho ofereixen</strong>. Podeu contactar amb elles per concretar la manera de "
+#~ "heu indicat que <strong>necessiteu %(name)s,"
+#~ " i hi ha %(count)s entitats que "
+#~ "ho ofereixen</strong>. Podeu contactar amb "
+#~ "elles per concretar la manera de "
 #~ "col·laborar."
 #~ msgstr ""
-#~ "heu indicat que <strong>necessiteu %(name)s, i hi ha %(count)s entitats que "
-#~ "ho ofereixen</strong>. Podeu contactar amb elles per concretar la manera de "
+#~ "heu indicat que <strong>necessiteu %(name)s,"
+#~ " i hi ha %(count)s entitats que "
+#~ "ho ofereixen</strong>. Podeu contactar amb "
+#~ "elles per concretar la manera de "
 #~ "col·laborar."
 
 #~ msgid "Què pots trobar dins de l'aplicació?"
 #~ msgstr "Què pots trobar dins de l'aplicació?"
 
 #~ msgid ""
-#~ "A sota podeu veure captures de com es veu l'aplicació per dins, com és el "
-#~ "procés d'alta, la pàgina de la vostra organització, i el procés de fer lliga "
-#~ "amb altres entitats."
+#~ "A sota podeu veure captures de com"
+#~ " es veu l'aplicació per dins, com "
+#~ "és el procés d'alta, la pàgina de"
+#~ " la vostra organització, i el procés"
+#~ " de fer lliga amb altres entitats."
 #~ msgstr ""
-#~ "A sota podeu veure captures de com es veu l'aplicació per dins, com és el "
-#~ "procés d'alta, la pàgina de la vostra organització, i el procés de fer lliga "
-#~ "amb altres entitats."
+#~ "A sota podeu veure captures de com"
+#~ " es veu l'aplicació per dins, com "
+#~ "és el procés d'alta, la pàgina de"
+#~ " la vostra organització, i el procés"
+#~ " de fer lliga amb altres entitats."
 
 #~ msgid "Recursos nous"
 #~ msgstr "Recursos nous"
@@ -3463,49 +3589,69 @@ msgstr ""
 #~ msgstr "Us han declinat una petició"
 
 #~ msgid ""
-#~ "Us enviem aquest missatge des de %(name)s ja que %(solicitor)s va demanar a "
-#~ "%(solicitee)s"
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que %(solicitor)s va demanar"
+#~ " a %(solicitee)s"
 #~ msgstr ""
-#~ "Us enviem aquest missatge des de %(name)s ja que %(solicitor)s va demanar a "
-#~ "%(solicitee)s"
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que %(solicitor)s va demanar"
+#~ " a %(solicitee)s"
 
 #~ msgid ""
-#~ "Podeu seguir parlant polsant a <strong>«Respon a tots»</strong> en aquest "
-#~ "mateix correu, i concretar els detalls de la vostra col·laboració."
+#~ "Podeu seguir parlant polsant a "
+#~ "<strong>«Respon a tots»</strong> en aquest "
+#~ "mateix correu, i concretar els detalls"
+#~ " de la vostra col·laboració."
 #~ msgstr ""
-#~ "Podeu seguir parlant polsant a <strong>«Respon a tots»</strong> en aquest "
-#~ "mateix correu, i concretar els detalls de la vostra col·laboració."
+#~ "Podeu seguir parlant polsant a "
+#~ "<strong>«Respon a tots»</strong> en aquest "
+#~ "mateix correu, i concretar els detalls"
+#~ " de la vostra col·laboració."
 
 #~ msgid ""
-#~ "Us enviem aquest missatge des de %(name)s ja que <strong>%(solicitee)s ha "
-#~ "declinat una petició</strong> que els vau fer el %(date)s per"
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que <strong>%(solicitee)s ha "
+#~ "declinat una petició</strong> que els "
+#~ "vau fer el %(date)s per"
 #~ msgstr ""
-#~ "Us enviem aquest missatge des de %(name)s ja que <strong>%(solicitee)s ha "
-#~ "declinat una petició</strong> que els vau fer el %(date)s per"
+#~ "Us enviem aquest missatge des de "
+#~ "%(name)s ja que <strong>%(solicitee)s ha "
+#~ "declinat una petició</strong> que els "
+#~ "vau fer el %(date)s per"
 
 #~ msgid "demanar"
 #~ msgstr "demanar"
 
 #~ msgid ""
-#~ "Sentim que aquesta oportunitat de col·laboració no haja prosperat, i esperem "
-#~ "que altres iniciatives tinguen més èxit en el futur."
+#~ "Sentim que aquesta oportunitat de "
+#~ "col·laboració no haja prosperat, i "
+#~ "esperem que altres iniciatives tinguen "
+#~ "més èxit en el futur."
 #~ msgstr ""
-#~ "Sentim que aquesta oportunitat de col·laboració no haja prosperat, i esperem "
-#~ "que altres iniciatives tinguen més èxit en el futur."
+#~ "Sentim que aquesta oportunitat de "
+#~ "col·laboració no haja prosperat, i "
+#~ "esperem que altres iniciatives tinguen "
+#~ "més èxit en el futur."
 
 #~ msgid "Heu arribat a fer l'intercanvi finalment?"
 #~ msgstr "Heu arribat a fer l'intercanvi finalment?"
 
 #~ msgid ""
-#~ "Heu començat una conversa per correu per col·laborar amb algunes "
-#~ "organitzacions, però que no heu indicat a la plataforma si heu arribat a un "
-#~ "acord finalment. Aquesta informació ens pot ser molt útil per millorar la "
-#~ "plataforma."
+#~ "Heu començat una conversa per correu "
+#~ "per col·laborar amb algunes organitzacions,"
+#~ " però que no heu indicat a la"
+#~ " plataforma si heu arribat a un "
+#~ "acord finalment. Aquesta informació ens "
+#~ "pot ser molt útil per millorar la"
+#~ " plataforma."
 #~ msgstr ""
-#~ "Heu començat una conversa per correu per col·laborar amb algunes "
-#~ "organitzacions, però que no heu indicat a la plataforma si heu arribat a un "
-#~ "acord finalment. Aquesta informació ens pot ser molt útil per millorar la "
-#~ "plataforma."
+#~ "Heu començat una conversa per correu "
+#~ "per col·laborar amb algunes organitzacions,"
+#~ " però que no heu indicat a la"
+#~ " plataforma si heu arribat a un "
+#~ "acord finalment. Aquesta informació ens "
+#~ "pot ser molt útil per millorar la"
+#~ " plataforma."
 
 #~ msgid "<strong>Teniu una confirmació pendent</strong>,"
 #~ msgid_plural "<strong>Teniu %(num)d confirmacions pendents</strong>,"
@@ -3522,28 +3668,34 @@ msgstr ""
 #~ msgstr "%(org)s va sol·licitar %(resource)s"
 
 #~ msgid ""
-#~ "podrà acceptar o rebutjar la comunicació. Si l'accepta, s'iniciarà una "
+#~ "podrà acceptar o rebutjar la "
+#~ "comunicació. Si l'accepta, s'iniciarà una "
 #~ "conversa per correu electrònic."
 #~ msgstr ""
-#~ "podrà acceptar o rebutjar la comunicació. Si l'accepta, s'iniciarà una "
+#~ "podrà acceptar o rebutjar la "
+#~ "comunicació. Si l'accepta, s'iniciarà una "
 #~ "conversa per correu electrònic."
 
 #~ msgid ""
-#~ "La darrera vegada que us vau posar en contacte amb aquesta entitat, van "
-#~ "declinar la comunicació."
+#~ "La darrera vegada que us vau posar"
+#~ " en contacte amb aquesta entitat, van"
+#~ " declinar la comunicació."
 #~ msgstr ""
-#~ "La darrera vegada que us vau posar en contacte amb aquesta entitat, van "
-#~ "declinar la comunicació."
+#~ "La darrera vegada que us vau posar"
+#~ " en contacte amb aquesta entitat, van"
+#~ " declinar la comunicació."
 
 #~ msgid "Se li enviarà un missatge a "
 #~ msgstr "Se li enviarà un missatge a "
 
 #~ msgid ""
-#~ ", que podrà acceptar o rebutjar la comunicació. Si l'accepta, s'iniciarà una "
-#~ "conversa per correu electrònic"
+#~ ", que podrà acceptar o rebutjar la"
+#~ " comunicació. Si l'accepta, s'iniciarà una"
+#~ " conversa per correu electrònic"
 #~ msgstr ""
-#~ ", que podrà acceptar o rebutjar la comunicació. Si l'accepta, s'iniciarà una "
-#~ "conversa per correu electrònic"
+#~ ", que podrà acceptar o rebutjar la"
+#~ " comunicació. Si l'accepta, s'iniciarà una"
+#~ " conversa per correu electrònic"
 
 #~ msgid "Missatge que va enviar"
 #~ msgstr "Missatge que va enviar"
@@ -3564,15 +3716,23 @@ msgstr ""
 #~ msgstr "Declina la conversa per correu"
 
 #~ msgid ""
-#~ "Per favor, indiqueu si accepteu iniciar una conversa per correu. En cas que "
-#~ "si, s'iniciarà una cadena de correus electrònics entre les dues parts en la "
-#~ "qual podreu parlar de la possible col·laboració. Iniciar la conversa per "
-#~ "correu no us obliga a arribar a cap acord."
+#~ "Per favor, indiqueu si accepteu iniciar"
+#~ " una conversa per correu. En cas "
+#~ "que si, s'iniciarà una cadena de "
+#~ "correus electrònics entre les dues parts"
+#~ " en la qual podreu parlar de la"
+#~ " possible col·laboració. Iniciar la "
+#~ "conversa per correu no us obliga a"
+#~ " arribar a cap acord."
 #~ msgstr ""
-#~ "Per favor, indiqueu si accepteu iniciar una conversa per correu. En cas que "
-#~ "si, s'iniciarà una cadena de correus electrònics entre les dues parts en la "
-#~ "qual podreu parlar de la possible col·laboració. Iniciar la conversa per "
-#~ "correu no us obliga a arribar a cap acord."
+#~ "Per favor, indiqueu si accepteu iniciar"
+#~ " una conversa per correu. En cas "
+#~ "que si, s'iniciarà una cadena de "
+#~ "correus electrònics entre les dues parts"
+#~ " en la qual podreu parlar de la"
+#~ " possible col·laboració. Iniciar la "
+#~ "conversa per correu no us obliga a"
+#~ " arribar a cap acord."
 
 #~ msgid "Actualitzant..."
 #~ msgstr "Actualitzant..."
@@ -3593,11 +3753,15 @@ msgstr ""
 #~ msgstr "No s'ha arribat a un acord"
 
 #~ msgid ""
-#~ "Per favor, indiqueu si finalment s'ha arribat a un acord de col·laboració. "
-#~ "Aquesta informació es farà servir només a nivell estadístic"
+#~ "Per favor, indiqueu si finalment s'ha"
+#~ " arribat a un acord de col·laboració."
+#~ " Aquesta informació es farà servir "
+#~ "només a nivell estadístic"
 #~ msgstr ""
-#~ "Per favor, indiqueu si finalment s'ha arribat a un acord de col·laboració. "
-#~ "Aquesta informació es farà servir només a nivell estadístic"
+#~ "Per favor, indiqueu si finalment s'ha"
+#~ " arribat a un acord de col·laboració."
+#~ " Aquesta informació es farà servir "
+#~ "només a nivell estadístic"
 
 #~ msgid "No es va arribar a un acord"
 #~ msgstr "No es va arribar a un acord"
@@ -3609,33 +3773,45 @@ msgstr ""
 #~ msgstr "Accepta automàticament les peticions"
 
 #~ msgid ""
-#~ "Si una organització us fa una petició, us enviarem un correu electrònic a les "
-#~ "dos organitzacions perquè us comuniqueu"
+#~ "Si una organització us fa una "
+#~ "petició, us enviarem un correu "
+#~ "electrònic a les dos organitzacions "
+#~ "perquè us comuniqueu"
 #~ msgstr ""
-#~ "Si una organització us fa una petició, us enviarem un correu electrònic a les "
-#~ "dos organitzacions perquè us comuniqueu"
+#~ "Si una organització us fa una "
+#~ "petició, us enviarem un correu "
+#~ "electrònic a les dos organitzacions "
+#~ "perquè us comuniqueu"
 
 #~ msgid "Informa immediatament de les peticions rebutjades"
 #~ msgstr "Informa immediatament de les peticions rebutjades"
 
 #~ msgid ""
-#~ "Si envieu una petició i l'altra organització la rebutja, us enviarem un "
-#~ "correu perquè ho sapigueu"
+#~ "Si envieu una petició i l'altra "
+#~ "organització la rebutja, us enviarem un"
+#~ " correu perquè ho sapigueu"
 #~ msgstr ""
-#~ "Si envieu una petició i l'altra organització la rebutja, us enviarem un "
-#~ "correu perquè ho sapigueu"
+#~ "Si envieu una petició i l'altra "
+#~ "organització la rebutja, us enviarem un"
+#~ " correu perquè ho sapigueu"
 
 #~ msgid "Acords pendents"
 #~ msgstr "Acords pendents"
 
 #~ msgid ""
-#~ "Informa de peticions en les que s'ha establert comunicació per correu, però "
-#~ "que estan pendents d'informar si hi ha hagut acord o no. La notificació es "
-#~ "repeteix fins que es resol"
+#~ "Informa de peticions en les que "
+#~ "s'ha establert comunicació per correu, "
+#~ "però que estan pendents d'informar si"
+#~ " hi ha hagut acord o no. La "
+#~ "notificació es repeteix fins que es "
+#~ "resol"
 #~ msgstr ""
-#~ "Informa de peticions en les que s'ha establert comunicació per correu, però "
-#~ "que estan pendents d'informar si hi ha hagut acord o no. La notificació es "
-#~ "repeteix fins que es resol"
+#~ "Informa de peticions en les que "
+#~ "s'ha establert comunicació per correu, "
+#~ "però que estan pendents d'informar si"
+#~ " hi ha hagut acord o no. La "
+#~ "notificació es repeteix fins que es "
+#~ "resol"
 
 #~ msgid "Petició enviada el %(time)s"
 #~ msgstr "Petició enviada el %(time)s"
@@ -3731,11 +3907,13 @@ msgstr ""
 #~ msgstr "Entra amb un compte de Google"
 
 #~ msgid ""
-#~ "Per inscriure una entitat, primer heu de crear un compte. Si ja el teniu "
-#~ "creat, podeu iniciar sessió."
+#~ "Per inscriure una entitat, primer heu"
+#~ " de crear un compte. Si ja el"
+#~ " teniu creat, podeu iniciar sessió."
 #~ msgstr ""
-#~ "Per inscriure una entitat, primer heu de crear un compte. Si ja el teniu "
-#~ "creat, podeu iniciar sessió."
+#~ "Per inscriure una entitat, primer heu"
+#~ " de crear un compte. Si ja el"
+#~ " teniu creat, podeu iniciar sessió."
 
 #~ msgid "Registra't amb un compte de Google"
 #~ msgstr "Registra't amb un compte de Google"
@@ -3753,13 +3931,19 @@ msgstr ""
 #~ msgstr "Cerca contactes rebuts"
 
 #~ msgid ""
-#~ "En aquesta pàgina podeu veure les persones que us han enviat missatges en "
-#~ "referència a les necessitats que heu publicat. Podeu posar-vos en contacte "
-#~ "amb elles per correu electrònic."
+#~ "En aquesta pàgina podeu veure les "
+#~ "persones que us han enviat missatges "
+#~ "en referència a les necessitats que "
+#~ "heu publicat. Podeu posar-vos en "
+#~ "contacte amb elles per correu "
+#~ "electrònic."
 #~ msgstr ""
-#~ "En aquesta pàgina podeu veure les persones que us han enviat missatges en "
-#~ "referència a les necessitats que heu publicat. Podeu posar-vos en contacte "
-#~ "amb elles per correu electrònic."
+#~ "En aquesta pàgina podeu veure les "
+#~ "persones que us han enviat missatges "
+#~ "en referència a les necessitats que "
+#~ "heu publicat. Podeu posar-vos en "
+#~ "contacte amb elles per correu "
+#~ "electrònic."
 
 #~ msgid "contactes rebuts"
 #~ msgstr "contactes rebuts"
@@ -3771,11 +3955,13 @@ msgstr ""
 #~ msgstr "Encara no heu rebut contactes en referència a anuncis publicats"
 
 #~ msgid ""
-#~ "En podreu rebre sempre que publiqueu alguna necessitat des de la pàgina de "
-#~ "«Entitat»"
+#~ "En podreu rebre sempre que publiqueu "
+#~ "alguna necessitat des de la pàgina "
+#~ "de «Entitat»"
 #~ msgstr ""
-#~ "En podreu rebre sempre que publiqueu alguna necessitat des de la pàgina de "
-#~ "«Entitat»"
+#~ "En podreu rebre sempre que publiqueu "
+#~ "alguna necessitat des de la pàgina "
+#~ "de «Entitat»"
 
 #~ msgid "Guia metodològica"
 #~ msgstr "Guia metodològica"
@@ -3784,15 +3970,19 @@ msgstr ""
 #~ msgstr "Comprova amb quantes entitats fas lliga"
 
 #~ msgid ""
-#~ "Hi ha <strong>${ matches.offers }</strong> entitats que ofereixen el que "
-#~ "necessiteu i <strong>${ matches.needs }</strong> entitats que necessiten el "
-#~ "mateix que vosaltres. Si us inscriviu podreu contactar amb elles i "
-#~ "col·laborar."
+#~ "Hi ha <strong>${ matches.offers }</strong> "
+#~ "entitats que ofereixen el que necessiteu"
+#~ " i <strong>${ matches.needs }</strong> "
+#~ "entitats que necessiten el mateix que"
+#~ " vosaltres. Si us inscriviu podreu "
+#~ "contactar amb elles i col·laborar."
 #~ msgstr ""
-#~ "Hi ha <strong>${ matches.offers }</strong> entitats que ofereixen el que "
-#~ "necessiteu i <strong>${ matches.needs }</strong> entitats que necessiten el "
-#~ "mateix que vosaltres. Si us inscriviu podreu contactar amb elles i "
-#~ "col·laborar."
+#~ "Hi ha <strong>${ matches.offers }</strong> "
+#~ "entitats que ofereixen el que necessiteu"
+#~ " i <strong>${ matches.needs }</strong> "
+#~ "entitats que necessiten el mateix que"
+#~ " vosaltres. Si us inscriviu podreu "
+#~ "contactar amb elles i col·laborar."
 
 #~ msgid "Inscriu la teua entitat"
 #~ msgstr "Inscriu la teua entitat"
@@ -3810,11 +4000,17 @@ msgstr ""
 #~ msgstr "Us desborden les qüestions legals?"
 
 #~ msgid ""
-#~ "Segur que teniu dubtes a l'hora de saber si cal contractar una assegurança "
-#~ "per a alguna activitat o si heu de complir amb la Llei de Transparència,"
+#~ "Segur que teniu dubtes a l'hora de"
+#~ " saber si cal contractar una "
+#~ "assegurança per a alguna activitat o "
+#~ "si heu de complir amb la Llei "
+#~ "de Transparència,"
 #~ msgstr ""
-#~ "Segur que teniu dubtes a l'hora de saber si cal contractar una assegurança "
-#~ "per a alguna activitat o si heu de complir amb la Llei de Transparència,"
+#~ "Segur que teniu dubtes a l'hora de"
+#~ " saber si cal contractar una "
+#~ "assegurança per a alguna activitat o "
+#~ "si heu de complir amb la Llei "
+#~ "de Transparència,"
 
 #~ msgid "O per exemple fiscals i comptables?"
 #~ msgstr "O per exemple fiscals i comptables?"
@@ -3823,11 +4019,15 @@ msgstr ""
 #~ msgstr "Voleu aprendre a redactar projectes? Fem lliga!"
 
 #~ msgid ""
-#~ "Quantes vegades us hauria anat bé que us orientaren quan us poseu davant la "
-#~ "paperassa per a demanar recursos econòmics a l'administració?"
+#~ "Quantes vegades us hauria anat bé "
+#~ "que us orientaren quan us poseu "
+#~ "davant la paperassa per a demanar "
+#~ "recursos econòmics a l'administració?"
 #~ msgstr ""
-#~ "Quantes vegades us hauria anat bé que us orientaren quan us poseu davant la "
-#~ "paperassa per a demanar recursos econòmics a l'administració?"
+#~ "Quantes vegades us hauria anat bé "
+#~ "que us orientaren quan us poseu "
+#~ "davant la paperassa per a demanar "
+#~ "recursos econòmics a l'administració?"
 
 #~ msgid "Per exemple per a demanar una subvenció"
 #~ msgstr "Per exemple per a demanar una subvenció"
@@ -3836,11 +4036,15 @@ msgstr ""
 #~ msgstr "Busqueu un equip de so? Fem lliga!"
 
 #~ msgid ""
-#~ "Resulta que voleu fer un acte en el carrer i us aniria molt bé un equip de so "
-#~ "perquè s'escolte a les persones participants."
+#~ "Resulta que voleu fer un acte en"
+#~ " el carrer i us aniria molt bé"
+#~ " un equip de so perquè s'escolte "
+#~ "a les persones participants."
 #~ msgstr ""
-#~ "Resulta que voleu fer un acte en el carrer i us aniria molt bé un equip de so "
-#~ "perquè s'escolte a les persones participants."
+#~ "Resulta que voleu fer un acte en"
+#~ " el carrer i us aniria molt bé"
+#~ " un equip de so perquè s'escolte "
+#~ "a les persones participants."
 
 #~ msgid "Microfonia, altaveus, una taula de mescles."
 #~ msgstr "Microfonia, altaveus, una taula de mescles."
@@ -3855,11 +4059,15 @@ msgstr ""
 #~ msgstr "Necessiteu un projector? Fem lliga!"
 
 #~ msgid ""
-#~ "Entre les associacions fàcilment fareu lliga amb alguna que us el pot deixar. "
-#~ "Contacteu i concreteu les condicions!"
+#~ "Entre les associacions fàcilment fareu "
+#~ "lliga amb alguna que us el pot "
+#~ "deixar. Contacteu i concreteu les "
+#~ "condicions!"
 #~ msgstr ""
-#~ "Entre les associacions fàcilment fareu lliga amb alguna que us el pot deixar. "
-#~ "Contacteu i concreteu les condicions!"
+#~ "Entre les associacions fàcilment fareu "
+#~ "lliga amb alguna que us el pot "
+#~ "deixar. Contacteu i concreteu les "
+#~ "condicions!"
 
 #~ msgid "O algun altre recurs audiovisual? Un equip de so potser?"
 #~ msgstr "O algun altre recurs audiovisual? Un equip de so potser?"
@@ -3868,18 +4076,24 @@ msgstr ""
 #~ msgstr "Voleu formar-vos? Fem lliga!"
 
 #~ msgid ""
-#~ "Us agradria ensenyar com funcionen les xarxes socials? Voleu compartir algun "
-#~ "altre coneixement? Segur que trobeu amb qui compartir-lo."
+#~ "Us agradria ensenyar com funcionen les"
+#~ " xarxes socials? Voleu compartir algun "
+#~ "altre coneixement? Segur que trobeu amb"
+#~ " qui compartir-lo."
 #~ msgstr ""
-#~ "Us agradria ensenyar com funcionen les xarxes socials? Voleu compartir algun "
-#~ "altre coneixement? Segur que trobeu amb qui compartir-lo."
+#~ "Us agradria ensenyar com funcionen les"
+#~ " xarxes socials? Voleu compartir algun "
+#~ "altre coneixement? Segur que trobeu amb"
+#~ " qui compartir-lo."
 
 #~ msgid ""
-#~ "Per exemple en pàgines web? o en com millorar el funcionament de la vostra "
-#~ "assemblea?"
+#~ "Per exemple en pàgines web? o en"
+#~ " com millorar el funcionament de la"
+#~ " vostra assemblea?"
 #~ msgstr ""
-#~ "Per exemple en pàgines web? o en com millorar el funcionament de la vostra "
-#~ "assemblea?"
+#~ "Per exemple en pàgines web? o en"
+#~ " com millorar el funcionament de la"
+#~ " vostra assemblea?"
 
 #~ msgid "Mapa d'entitats"
 #~ msgstr "Mapa d'entitats"
@@ -3969,24 +4183,66 @@ msgstr ""
 #~ msgstr "Realitzem l'intercanvi!"
 
 #~ msgid ""
-#~ "Et farem una sèrie de preguntes sobre els recursos que teniu o necessiteu, i "
-#~ "podreu respondre «Sí» o «No» a cadascuna, i també indicar alguns detalls si "
-#~ "així ho voleu."
+#~ "Et farem una sèrie de preguntes "
+#~ "sobre els recursos que teniu o "
+#~ "necessiteu, i podreu respondre «Sí» o"
+#~ " «No» a cadascuna, i també indicar"
+#~ " alguns detalls si així ho voleu."
 #~ msgstr ""
-#~ "Et farem una sèrie de preguntes sobre els recursos que teniu o necessiteu, i "
-#~ "podreu respondre «Sí» o «No» a cadascuna, i també indicar alguns detalls si "
-#~ "així ho voleu."
+#~ "Et farem una sèrie de preguntes "
+#~ "sobre els recursos que teniu o "
+#~ "necessiteu, i podreu respondre «Sí» o"
+#~ " «No» a cadascuna, i també indicar"
+#~ " alguns detalls si així ho voleu."
 
 #~ msgid ""
-#~ "Si et va bé fer el procés ara, clica «Endavant!». Si no, pots clicar «Ho faré "
-#~ "més tard»."
+#~ "Si et va bé fer el procés "
+#~ "ara, clica «Endavant!». Si no, pots "
+#~ "clicar «Ho faré més tard»."
 #~ msgstr ""
-#~ "Si et va bé fer el procés ara, clica «Endavant!». Si no, pots clicar «Ho faré "
-#~ "més tard»."
+#~ "Si et va bé fer el procés "
+#~ "ara, clica «Endavant!». Si no, pots "
+#~ "clicar «Ho faré més tard»."
 
 #~ msgid ""
-#~ "Si et va bé seguir el procés, clica «Endavant!». Si no, pots clicar «Ho faré "
-#~ "més tard»."
+#~ "Si et va bé seguir el procés, "
+#~ "clica «Endavant!». Si no, pots clicar"
+#~ " «Ho faré més tard»."
 #~ msgstr ""
-#~ "Si et va bé seguir el procés, clica «Endavant!». Si no, pots clicar «Ho faré "
-#~ "més tard»."
+#~ "Si et va bé seguir el procés, "
+#~ "clica «Endavant!». Si no, pots clicar"
+#~ " «Ho faré més tard»."
+
+#~ msgid "S'ha rebut un contacte a la web de %(name)s"
+#~ msgstr "S'ha rebut un contacte a la web de %(name)s"
+
+#~ msgid ""
+#~ "Des del correu %(email)s envien el següent missatge:\n"
+#~ "\n"
+#~ "%(content)s"
+#~ msgstr ""
+#~ "Des del correu %(email)s envien el següent missatge:\n"
+#~ "\n"
+#~ "%(content)s"
+
+#~ msgid "El formulari de contacte amb %(name)s s'ha enviat correctament"
+#~ msgstr "El formulari de contacte amb %(name)s s'ha enviat correctament"
+
+#~ msgid "Contacta amb nosaltres"
+#~ msgstr "Contacta amb nosaltres"
+
+#~ msgid "Gràcies per enviar el missatge! Et respondrem tan aviat com puguem."
+#~ msgstr "Gràcies per enviar el missatge! Et respondrem tan aviat com puguem."
+
+#~ msgid ""
+#~ "Si tens qualsevol pregunta o "
+#~ "suggerència, no dubtes a contactar amb"
+#~ " nosaltres, envia'ns un missatge!"
+#~ msgstr ""
+#~ "Si tens qualsevol pregunta o "
+#~ "suggerència, no dubtes a contactar amb"
+#~ " nosaltres, envia'ns un missatge!"
+
+#~ msgid "El teu correu electrònic. El farem servir per respondre't"
+#~ msgstr "El teu correu electrònic. El farem servir per respondre't"
+

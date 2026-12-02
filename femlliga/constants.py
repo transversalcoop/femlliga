@@ -96,6 +96,7 @@ RESOURCES = [
     ("SERVICE", _("Servei")),
     ("EQUIPMENT", _("Materials")),
     ("ALLIANCES", _("Aliances")),
+    ("EQUALITY_AND_FEMINISMS", _("Igualtat i Feminismes")),
     ("OTHER", _("Altres")),
 ]
 
@@ -110,6 +111,7 @@ RESOURCE_ICONS_MAP = {
     "TRAINING": "bi-book-half",
     "EQUIPMENT": "bi-gear-fill",
     "ALLIANCES": "bi-people-fill",
+    "EQUALITY_AND_FEMINISMS": "bi-shield-fill",
     "OTHER": "bi-three-dots",
 }
 
@@ -121,6 +123,7 @@ RESOURCE_DESCRIPTIONS_MAP = {
         "Material pedagògic i de sensibilització, d'exposicions, de fires, bibliogràfic, pamflets, cartells, material esportiu, de cuina, mobles, ferramentes o d'altres"
     ),
     "ALLIANCES": _("Intercooperació, col·laboracions i creació de xarxes"),
+    "EQUALITY_AND_FEMINISMS": _("Promoció de l'igualtat i els drets de les dones"),
     "OTHER": _("Altres possibilitats que no encaixen en les categories anteriors"),
 }
 
@@ -172,6 +175,22 @@ RESOURCE_OPTIONS_MAP = {
         ("USERS_REFERRAL", _("Derivació d'usuàries")),
         ("SUPPORT_GROUPS", _("Xarxes i grups de suport")),
         ("COMMON_STRATEGY", _("Estratègia i protocols conjunts")),
+    ),
+    "EQUALITY_AND_FEMINISMS": (
+
+        ("EQUALITY_PLANS", _("Plans i estratègies d'igualtat")),
+        ("EQUALITY_COMMUNICATION", _("Comunicació inclusiva i no sexista")),
+        ("EQUALITY_PREVENTION", _("Prevenció de violències masclistes")),
+        ("EQUALITY_EMOTIONAL_MANAGEMENT", _("Gestió emocional i resolució de conflictes")),
+        ("EQUALITY_PARTICIPATION", _("Participació i governança inclusiva")),
+        ("EQUALITY_CONCILIATION", _("Conciliació i corresponsabilitat")),
+        ("EQUALITY_TRAINING", _("Formació en igualtat i feminismes")),
+        ("EQUALITY_PROTOCOLS", _("Protocols i bones pràctiques en relació a la igualtat")),
+        ("EQUALITY_PERSPECTIVE", _("Perspectiva feminista aplicada (ulleres liles)")),
+        ("EQUALITY_INTERSECTIONALITY", _("Interseccionalitat")),
+        ("EQUALITY_SEXUAL_GENDER_DIVERSITY", _("Diversitat sexual i de gènere")),
+        ("EQUALITY_MASCULINITIES", _("Masculinitats")),
+        ("EQUALITY_COEDUCATION", _("Coeducació")),
     ),
     "OTHER": (),
 }

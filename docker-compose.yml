@@ -5,7 +5,7 @@
     },
     "web": {
       "build": ".",
-      "command": "bash -c 'python /code/manage.py migrate && sleep infinity'",
+      "command": "bash -c '/opt/venv/bin/python /code/manage.py migrate && /opt/venv/bin/python /code/manage.py runserver 0.0.0.0:8000'",
       "volumes": [
         ".:/code",
       ],
@@ -22,6 +22,8 @@
         "DJANGO_ALLOWED_HOSTS=.localhost,127.0.0.1,[::1],192.168.0.21,192.168.1.138,192.168.0.17",
         "DJANGO_DATABASE=sqlite",
         # for console emails
+        "DJANGO_DEFAULT_FROM_EMAIL=no-reply@femlliga.org",
+        "DJANGO_SERVER_EMAIL=root@femlliga.org",
         "DJANGO_EMAIL_BACKEND=django.core.mail.backends.console.EmailBackend",
         # for real emails
         #"DJANGO_DEFAULT_FROM_EMAIL=${DJANGO_FROM_EMAIL}",

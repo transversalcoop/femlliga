@@ -1,4 +1,5 @@
 import bleach
+from allauth.socialaccount.models import SocialApp
 from allauth.socialaccount.templatetags.socialaccount import provider_login_url
 from django.conf import settings
 from django.contrib.sites.shortcuts import get_current_site
@@ -113,7 +114,11 @@ def clean(s, style=False):
 
 
 def provider_login_url_wrapper(request, provider, **params):
-    return provider_login_url({"request": request}, provider, **params)
+    try:
+        return provider_login_url({"request": request}, provider, **params)
+    except SocialApp.DoesNotExist:
+        # no social app configured in the database for this provider
+        return None
 
 
 def option_is_publishable(resource_type, resource_code, option):

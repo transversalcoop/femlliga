@@ -35,9 +35,11 @@
     </a>
   </div>
 
+  {% if provider_login_url(request, "google") %}
   <div class="mt-4">
     {{ arrow_btn_link(_("Continua amb Google"), provider_login_url(request, "google"), "", image=static("google_logo.png"), image_alt=_("Logo de Google")) }}
   </div>
+  {% endif %}
 </form>
 {% endblock %}
 
